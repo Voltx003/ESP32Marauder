@@ -1,0 +1,1078 @@
+Processing esp32_marauder_cyd_2usb (board: esp32dev; platform: espressif32; framework: arduino)
+--------------------------------------------------------------------------------
+Library Manager: Installing h2zero/NimBLE-Arduino
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: NimBLE-Arduino@2.3.7 has been installed!
+Library Manager: Installing bodmer/TFT_eSPI @ ^2.5.0
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: TFT_eSPI@2.5.43 has been installed!
+Library Manager: Installing adafruit/Adafruit NeoPixel @ ^1.11.0
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: Adafruit NeoPixel@1.15.3 has been installed!
+Library Manager: Installing bblanchon/ArduinoJson @ ^6.21.0
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: ArduinoJson@6.21.5 has been installed!
+Library Manager: Installing bodmer/JPEGDecoder @ ^1.8.1
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: JPEGDecoder@1.8.1 has been installed!
+Library Manager: Installing ivanseidel/LinkedList @ 0.0.0-alpha+sha.dac3874d28
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: LinkedList@0.0.0-alpha+sha.dac3874d28 has been installed!
+Library Manager: Installing stevemarple/MicroNMEA @ ^2.0.6
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: MicroNMEA@2.0.6 has been installed!
+Library Manager: Installing git+https://github.com/PaulStoffregen/XPT2046_Touchscreen.git
+git version 2.52.0
+Cloning into '/home/jules/.platformio/.cache/tmp/pkg-installing-r6xtbml6'...
+Library Manager: XPT2046_Touchscreen@1.4.0+sha.f956c5d has been installed!
+Library Manager: Installing marian-craciunescu/ESP32Ping @ ^1.7
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: ESP32Ping@1.7.0 has been installed!
+Library Manager: Installing lewisxhe/XPowersLib @ ^0.2.1
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: XPowersLib@0.2.9 has been installed!
+Library Manager: Installing adafruit/Adafruit MAX1704X @ ^1.0.0
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: Adafruit MAX1704X@1.0.3 has been installed!
+Library Manager: Resolving dependencies...
+Library Manager: Installing Adafruit BusIO
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: Adafruit BusIO@1.17.4 has been installed!
+Library Manager: Installing plerup/EspSoftwareSerial
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: EspSoftwareSerial@8.2.0 has been installed!
+Library Manager: Resolving dependencies...
+Library Manager: Installing dok-net/ghostl @ ^1.0.0
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: ghostl@1.0.1 has been installed!
+Library Manager: Installing git+https://github.com/me-no-dev/ESPAsyncWebServer.git
+git version 2.52.0
+Cloning into '/home/jules/.platformio/.cache/tmp/pkg-installing-9espx__0'...
+Library Manager: ESPAsyncWebServer@3.6.0+sha.ad3741d has been installed!
+Library Manager: Resolving dependencies...
+Library Manager: Installing ESP32Async/AsyncTCP @ ^3.3.2
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: AsyncTCP@3.4.10 has been installed!
+Library Manager: Installing git+https://github.com/me-no-dev/AsyncTCP.git
+git version 2.52.0
+Cloning into '/home/jules/.platformio/.cache/tmp/pkg-installing-4wza3ng2'...
+Library Manager: AsyncTCP@3.3.2+sha.ef448a8 has been installed!
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32dev.html
+PLATFORM: Espressif 32 (6.12.0) > Espressif ESP32 Dev Module
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES:
+ - framework-arduinoespressif32 @ 3.20017.241212+sha.dcc1105b
+ - tool-esptoolpy @ 2.40900.250804 (4.9.0)
+ - toolchain-xtensa-esp32 @ 8.4.0+2021r2-patch5
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 58 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- NimBLE-Arduino @ 2.3.7
+|-- TFT_eSPI @ 2.5.43
+|-- Adafruit NeoPixel @ 1.15.3
+|-- ArduinoJson @ 6.21.5
+|-- JPEGDecoder @ 1.8.1
+|-- LinkedList @ 0.0.0-alpha+sha.dac3874d28
+|-- MicroNMEA @ 2.0.6
+|-- XPT2046_Touchscreen @ 1.4.0+sha.f956c5d
+|-- ESP32Ping @ 1.7.0
+|-- XPowersLib @ 0.2.9
+|-- Adafruit MAX1704X @ 1.0.3
+|-- EspSoftwareSerial @ 8.2.0
+|-- ESPAsyncWebServer @ 3.6.0+sha.ad3741d
+|-- AsyncTCP @ 3.3.2+sha.ef448a8
+|-- WiFi @ 2.0.0
+|-- Wire @ 2.0.0
+|-- SPIFFS @ 2.0.0
+|-- FS @ 2.0.0
+|-- SPI @ 2.0.0
+|-- SD @ 2.0.0
+|-- Update @ 2.0.0
+|-- DNSServer @ 2.0.0
+Building in release mode
+Compiling .pio/build/esp32_marauder_cyd_2usb/src/core/settings.cpp.o
+In file included from src/core/settings.h:6,
+                 from src/core/settings.cpp:1:
+src/core/configs.h:10: warning: "MARAUDER_CYD_2USB" redefined
+   #define MARAUDER_CYD_2USB
+
+<command-line>: note: this is the location of the previous definition
+Compiling .pio/build/esp32_marauder_cyd_2usb/src/features/cli/CommandLine.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/src/features/display/Display.cpp.o
+In file included from src/features/cli/CommandLine.h:6,
+                 from src/features/cli/CommandLine.cpp:1:
+src/core/configs.h:10: warning: "MARAUDER_CYD_2USB" redefined
+   #define MARAUDER_CYD_2USB
+
+<command-line>: note: this is the location of the previous definition
+Compiling .pio/build/esp32_marauder_cyd_2usb/src/features/gps/GpsInterface.cpp.o
+In file included from src/features/display/Display.h:6,
+                 from src/features/display/Display.cpp:1:
+src/core/configs.h:10: warning: "MARAUDER_CYD_2USB" redefined
+   #define MARAUDER_CYD_2USB
+
+<command-line>: note: this is the location of the previous definition
+In file included from src/features/gps/GpsInterface.h:10,
+                 from src/features/gps/GpsInterface.cpp:1:
+src/core/configs.h:10: warning: "MARAUDER_CYD_2USB" redefined
+   #define MARAUDER_CYD_2USB
+
+<command-line>: note: this is the location of the previous definition
+src/features/display/Display.cpp: In member function 'void Display::tftDrawXScaleButtons(byte)':
+src/features/display/Display.cpp:275:26: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+                         2);
+                          ^
+src/features/display/Display.cpp:285:26: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+                         2);
+                          ^
+src/features/display/Display.cpp: In member function 'void Display::tftDrawYScaleButtons(byte)':
+src/features/display/Display.cpp:308:26: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+                         2);
+                          ^
+src/features/display/Display.cpp:318:26: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+                         2);
+                          ^
+src/features/display/Display.cpp: In member function 'void Display::tftDrawChannelScaleButtons(int, bool)':
+src/features/display/Display.cpp:342:28: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+                           2);
+                            ^
+src/features/display/Display.cpp:352:28: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+                           2);
+                            ^
+src/features/display/Display.cpp:365:28: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+                           2);
+                            ^
+src/features/display/Display.cpp:375:28: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+                           2);
+                            ^
+src/features/display/Display.cpp: In member function 'void Display::tftDrawExitScaleButtons(bool)':
+src/features/display/Display.cpp:401:24: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+                       2);
+                        ^
+src/features/display/Display.cpp:414:24: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+                       2);
+                        ^
+src/core/settings.cpp: In member function 'bool Settings::toggleSetting(String)':
+src/core/settings.cpp:223:32: warning: control reaches end of non-void function [-Wreturn-type]
+   DynamicJsonDocument json(1024); // ArduinoJson v6
+                                ^
+src/core/settings.cpp: In member function 'String Settings::getSettingType(String)':
+src/core/settings.cpp:268:32: warning: control reaches end of non-void function [-Wreturn-type]
+   DynamicJsonDocument json(1024); // ArduinoJson v6
+                                ^
+Compiling .pio/build/esp32_marauder_cyd_2usb/src/features/input/Keyboard.cpp.o
+In file included from src/features/input/Keyboard.h:6,
+                 from src/features/input/Keyboard.cpp:1:
+src/core/configs.h:10: warning: "MARAUDER_CYD_2USB" redefined
+   #define MARAUDER_CYD_2USB
+
+<command-line>: note: this is the location of the previous definition
+Compiling .pio/build/esp32_marauder_cyd_2usb/src/features/input/Switches.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/src/features/input/TouchKeyboard.cpp.o
+In file included from src/features/input/TouchKeyboard.h:3,
+                 from src/features/input/TouchKeyboard.cpp:1:
+src/core/configs.h:10: warning: "MARAUDER_CYD_2USB" redefined
+   #define MARAUDER_CYD_2USB
+
+<command-line>: note: this is the location of the previous definition
+In file included from src/features/menu/../wifi/WiFiScan.h:26,
+                 from src/features/menu/MenuFunctions.h:20,
+                 from src/features/cli/CommandLine.h:9,
+                 from src/features/cli/CommandLine.cpp:1:
+src/features/web/EvilPortal.h: In member function 'virtual void CaptiveRequestHandler::handleRequest(AsyncWebServerRequest*)':
+src/features/web/EvilPortal.h:82:49: warning: 'void AsyncWebServerRequest::send_P(int, const String&, const char*, AwsTemplateProcessor)' is deprecated: Replaced by send(int code, const String& contentType, const char* content = asyncsrv::empty, AwsTemplateProcessor callback = nullptr) [-Wdeprecated-declarations]
+     request->send_P(200, "text/html", index_html);
+                                                 ^
+In file included from src/features/web/EvilPortal.h:6,
+                 from src/features/menu/../wifi/WiFiScan.h:26,
+                 from src/features/menu/MenuFunctions.h:20,
+                 from src/features/cli/CommandLine.h:9,
+                 from src/features/cli/CommandLine.cpp:1:
+.pio/libdeps/esp32_marauder_cyd_2usb/ESPAsyncWebServer/src/ESPAsyncWebServer.h:350:10: note: declared here
+     void send_P(int code, const String& contentType, PGM_P content, AwsTemplateProcessor callback = nullptr) {
+          ^~~~~~
+In file included from src/features/menu/MenuFunctions.h:20,
+                 from src/features/cli/CommandLine.h:9,
+                 from src/features/cli/CommandLine.cpp:1:
+src/features/menu/../wifi/WiFiScan.h: At global scope:
+src/features/menu/../wifi/WiFiScan.h:352:20: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+     char* prefix = "G";
+                    ^~~
+In file included from src/features/menu/MenuFunctions.h:20,
+                 from src/features/cli/CommandLine.h:9,
+                 from src/features/cli/CommandLine.cpp:1:
+src/features/menu/../wifi/WiFiScan.h:695:5: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+     };
+     ^
+src/features/menu/../wifi/WiFiScan.h:695:5: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+src/features/menu/../wifi/WiFiScan.h:695:5: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+src/features/menu/../wifi/WiFiScan.h:695:5: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+src/features/cli/CommandLine.cpp: In member function 'void CommandLine::runCommand(String)':
+src/features/cli/CommandLine.cpp:204:62: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+   LinkedList<String> cmd_args = this->parseCommand(input, " ");
+                                                              ^
+src/features/cli/CommandLine.cpp:1683:86: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+         LinkedList<String> ap_index = this->parseCommand(cmd_args.get(ap_sw + 1), ",");
+                                                                                      ^
+src/features/cli/CommandLine.cpp:1735:85: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+       LinkedList<String> sta_index = this->parseCommand(cmd_args.get(cl_sw + 1), ",");
+                                                                                     ^
+src/features/cli/CommandLine.cpp:1788:84: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+       LinkedList<String> ss_index = this->parseCommand(cmd_args.get(ss_sw + 1), ",");
+                                                                                    ^
+Compiling .pio/build/esp32_marauder_cyd_2usb/src/features/led/FlipperLED.cpp.o
+In file included from src/features/led/FlipperLED.h:6,
+                 from src/features/led/FlipperLED.cpp:1:
+src/core/configs.h:10: warning: "MARAUDER_CYD_2USB" redefined
+   #define MARAUDER_CYD_2USB
+
+<command-line>: note: this is the location of the previous definition
+Compiling .pio/build/esp32_marauder_cyd_2usb/src/features/led/LedInterface.cpp.o
+In file included from src/features/led/LedInterface.h:6,
+                 from src/features/led/LedInterface.cpp:1:
+src/core/configs.h:10: warning: "MARAUDER_CYD_2USB" redefined
+   #define MARAUDER_CYD_2USB
+
+<command-line>: note: this is the location of the previous definition
+Compiling .pio/build/esp32_marauder_cyd_2usb/src/features/menu/MenuFunctions.cpp.o
+In file included from src/features/menu/MenuFunctions.h:6,
+                 from src/features/menu/MenuFunctions.cpp:1:
+src/core/configs.h:10: warning: "MARAUDER_CYD_2USB" redefined
+   #define MARAUDER_CYD_2USB
+
+<command-line>: note: this is the location of the previous definition
+Compiling .pio/build/esp32_marauder_cyd_2usb/src/features/power/AXP192.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/src/features/power/BatteryInterface.cpp.o
+src/features/led/LedInterface.cpp: In member function 'uint32_t LedInterface::Wheel(byte)':
+src/features/led/LedInterface.cpp:101:1: warning: no return statement in function returning non-void [-Wreturn-type]
+ }
+ ^
+Compiling .pio/build/esp32_marauder_cyd_2usb/src/features/storage/Buffer.cpp.o
+In file included from src/features/power/BatteryInterface.h:8,
+                 from src/features/power/BatteryInterface.cpp:1:
+src/core/configs.h:10: warning: "MARAUDER_CYD_2USB" redefined
+   #define MARAUDER_CYD_2USB
+
+<command-line>: note: this is the location of the previous definition
+Compiling .pio/build/esp32_marauder_cyd_2usb/src/features/storage/SDInterface.cpp.o
+In file included from src/features/storage/SDInterface.h:6,
+                 from src/features/storage/SDInterface.cpp:1:
+src/core/configs.h:10: warning: "MARAUDER_CYD_2USB" redefined
+   #define MARAUDER_CYD_2USB
+
+<command-line>: note: this is the location of the previous definition
+Compiling .pio/build/esp32_marauder_cyd_2usb/src/features/web/EvilPortal.cpp.o
+In file included from src/core/settings.h:6,
+                 from src/features/storage/Buffer.h:8,
+                 from src/features/storage/Buffer.cpp:1:
+src/core/configs.h:10: warning: "MARAUDER_CYD_2USB" redefined
+   #define MARAUDER_CYD_2USB
+
+<command-line>: note: this is the location of the previous definition
+In file included from src/features/menu/../wifi/WiFiScan.h:26,
+                 from src/features/menu/MenuFunctions.h:20,
+                 from src/features/menu/MenuFunctions.cpp:1:
+src/features/web/EvilPortal.h: In member function 'virtual void CaptiveRequestHandler::handleRequest(AsyncWebServerRequest*)':
+src/features/web/EvilPortal.h:82:49: warning: 'void AsyncWebServerRequest::send_P(int, const String&, const char*, AwsTemplateProcessor)' is deprecated: Replaced by send(int code, const String& contentType, const char* content = asyncsrv::empty, AwsTemplateProcessor callback = nullptr) [-Wdeprecated-declarations]
+     request->send_P(200, "text/html", index_html);
+                                                 ^
+In file included from src/features/web/EvilPortal.h:6,
+                 from src/features/menu/../wifi/WiFiScan.h:26,
+                 from src/features/menu/MenuFunctions.h:20,
+                 from src/features/menu/MenuFunctions.cpp:1:
+.pio/libdeps/esp32_marauder_cyd_2usb/ESPAsyncWebServer/src/ESPAsyncWebServer.h:350:10: note: declared here
+     void send_P(int code, const String& contentType, PGM_P content, AwsTemplateProcessor callback = nullptr) {
+          ^~~~~~
+In file included from src/features/menu/MenuFunctions.h:20,
+                 from src/features/menu/MenuFunctions.cpp:1:
+src/features/menu/../wifi/WiFiScan.h: At global scope:
+src/features/menu/../wifi/WiFiScan.h:352:20: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+     char* prefix = "G";
+                    ^~~
+In file included from src/features/menu/MenuFunctions.h:20,
+                 from src/features/menu/MenuFunctions.cpp:1:
+src/features/menu/../wifi/WiFiScan.h:695:5: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+     };
+     ^
+src/features/menu/../wifi/WiFiScan.h:695:5: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+src/features/menu/../wifi/WiFiScan.h:695:5: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+src/features/menu/../wifi/WiFiScan.h:695:5: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+src/features/menu/MenuFunctions.cpp: In lambda function:
+src/features/menu/MenuFunctions.cpp:2013:26: warning: converting to non-pointer type 'char' from NULL [-Wconversion-null]
+             ssidBuf[i] = NULL;
+                          ^~~~
+In file included from src/features/web/EvilPortal.h:11,
+                 from src/features/web/EvilPortal.cpp:1:
+src/core/configs.h:10: warning: "MARAUDER_CYD_2USB" redefined
+   #define MARAUDER_CYD_2USB
+
+<command-line>: note: this is the location of the previous definition
+In file included from src/features/display/Display.h:20,
+                 from src/features/input/TouchKeyboard.h:7,
+                 from src/features/menu/MenuFunctions.h:13,
+                 from src/features/menu/MenuFunctions.cpp:1:
+src/features/menu/MenuFunctions.cpp: In lambda function:
+.pio/libdeps/esp32_marauder_cyd_2usb/TFT_eSPI/TFT_eSPI.h:312:25: warning: unsigned conversion from 'int' to 'uint8_t' {aka 'unsigned char'} changes value from '54938' to '154' [-Woverflow]
+ #define TFT_LIGHTGREY   0xD69A      /* 211, 211, 211 */
+                         ^~~~~~
+src/features/menu/MenuFunctions.cpp:2570:47: note: in expansion of macro 'TFT_LIGHTGREY'
+           this->addNodes(&wifiAPMenu, text09, TFT_LIGHTGREY, NULL, 0, [this]() {
+                                               ^~~~~~~~~~~~~
+src/features/menu/MenuFunctions.cpp: In member function 'void MenuFunctions::addNodes(Menu*, String, uint8_t, Menu*, int, std::function<void()>, bool, String)':
+src/features/menu/MenuFunctions.cpp:3331:86: warning: narrowing conversion of 'place' from 'int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+   menu->list->add(MenuNode{name, false, color, place, &new_button, selected, callable});
+                                                                                      ^
+src/features/menu/MenuFunctions.cpp: In member function 'void MenuFunctions::buildButtons(Menu*, int, String)':
+src/features/menu/MenuFunctions.cpp:3609:36: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+                                   1);
+                                    ^
+src/features/menu/MenuFunctions.cpp: In member function 'String MenuFunctions::callSetting(String)':
+src/features/menu/MenuFunctions.cpp:1335:56: warning: control reaches end of non-void function [-Wreturn-type]
+   String setting_type = settings_obj.getSettingType(key);
+                                                        ^
+src/features/storage/SDInterface.cpp: In member function 'fs::File SDInterface::getFile(String)':
+src/features/storage/SDInterface.cpp:108:1: warning: control reaches end of non-void function [-Wreturn-type]
+ }
+ ^
+Compiling .pio/build/esp32_marauder_cyd_2usb/src/features/wifi/WiFiScan.cpp.o
+In file included from src/features/wifi/WiFiScan.h:6,
+                 from src/features/wifi/WiFiScan.cpp:2:
+src/core/configs.h:10: warning: "MARAUDER_CYD_2USB" redefined
+   #define MARAUDER_CYD_2USB
+
+<command-line>: note: this is the location of the previous definition
+Compiling .pio/build/esp32_marauder_cyd_2usb/src/main.cpp.o
+In file included from src/main.cpp:8:
+src/core/configs.h:10: warning: "MARAUDER_CYD_2USB" redefined
+   #define MARAUDER_CYD_2USB
+
+<command-line>: note: this is the location of the previous definition
+In file included from src/features/web/EvilPortal.cpp:1:
+src/features/web/EvilPortal.h: In member function 'virtual void CaptiveRequestHandler::handleRequest(AsyncWebServerRequest*)':
+src/features/web/EvilPortal.h:82:49: warning: 'void AsyncWebServerRequest::send_P(int, const String&, const char*, AwsTemplateProcessor)' is deprecated: Replaced by send(int code, const String& contentType, const char* content = asyncsrv::empty, AwsTemplateProcessor callback = nullptr) [-Wdeprecated-declarations]
+     request->send_P(200, "text/html", index_html);
+                                                 ^
+In file included from src/features/web/EvilPortal.h:6,
+                 from src/features/web/EvilPortal.cpp:1:
+.pio/libdeps/esp32_marauder_cyd_2usb/ESPAsyncWebServer/src/ESPAsyncWebServer.h:350:10: note: declared here
+     void send_P(int code, const String& contentType, PGM_P content, AwsTemplateProcessor callback = nullptr) {
+          ^~~~~~
+src/features/web/EvilPortal.cpp: In lambda function:
+src/features/web/EvilPortal.cpp:67:51: warning: 'void AsyncWebServerRequest::send_P(int, const String&, const char*, AwsTemplateProcessor)' is deprecated: Replaced by send(int code, const String& contentType, const char* content = asyncsrv::empty, AwsTemplateProcessor callback = nullptr) [-Wdeprecated-declarations]
+       request->send_P(200, "text/html", index_html);
+                                                   ^
+In file included from src/features/web/EvilPortal.h:6,
+                 from src/features/web/EvilPortal.cpp:1:
+.pio/libdeps/esp32_marauder_cyd_2usb/ESPAsyncWebServer/src/ESPAsyncWebServer.h:350:10: note: declared here
+     void send_P(int code, const String& contentType, PGM_P content, AwsTemplateProcessor callback = nullptr) {
+          ^~~~~~
+src/features/web/EvilPortal.cpp: In lambda function:
+src/features/web/EvilPortal.cpp:98:53: warning: 'void AsyncWebServerRequest::send_P(int, const String&, const char*, AwsTemplateProcessor)' is deprecated: Replaced by send(int code, const String& contentType, const char* content = asyncsrv::empty, AwsTemplateProcessor callback = nullptr) [-Wdeprecated-declarations]
+         request->send_P(200, "text/html", index_html);
+                                                     ^
+In file included from src/features/web/EvilPortal.h:6,
+                 from src/features/web/EvilPortal.cpp:1:
+.pio/libdeps/esp32_marauder_cyd_2usb/ESPAsyncWebServer/src/ESPAsyncWebServer.h:350:10: note: declared here
+     void send_P(int code, const String& contentType, PGM_P content, AwsTemplateProcessor callback = nullptr) {
+          ^~~~~~
+src/main.cpp:177:17: warning: extra tokens at end of #ifdef directive
+   #ifdef defined(MARAUDER_M5STICKC) && !defined(MARAUDER_M5STICKCP2)
+                 ^
+Building .pio/build/esp32_marauder_cyd_2usb/bootloader.bin
+esptool.py v4.9.0
+Creating esp32 image...
+Merged 1 ELF section
+Successfully created esp32 image.
+Generating partitions .pio/build/esp32_marauder_cyd_2usb/partitions.bin
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLE2904.cpp.o
+In file included from src/main.cpp:16:
+src/features/web/EvilPortal.h: In member function 'virtual void CaptiveRequestHandler::handleRequest(AsyncWebServerRequest*)':
+src/features/web/EvilPortal.h:82:49: warning: 'void AsyncWebServerRequest::send_P(int, const String&, const char*, AwsTemplateProcessor)' is deprecated: Replaced by send(int code, const String& contentType, const char* content = asyncsrv::empty, AwsTemplateProcessor callback = nullptr) [-Wdeprecated-declarations]
+     request->send_P(200, "text/html", index_html);
+                                                 ^
+In file included from src/features/web/EvilPortal.h:6,
+                 from src/main.cpp:16:
+.pio/libdeps/esp32_marauder_cyd_2usb/ESPAsyncWebServer/src/ESPAsyncWebServer.h:350:10: note: declared here
+     void send_P(int code, const String& contentType, PGM_P content, AwsTemplateProcessor callback = nullptr) {
+          ^~~~~~
+In file included from src/features/wifi/WiFiScan.h:26,
+                 from src/features/wifi/WiFiScan.cpp:2:
+src/features/web/EvilPortal.h: In member function 'virtual void CaptiveRequestHandler::handleRequest(AsyncWebServerRequest*)':
+src/features/web/EvilPortal.h:82:49: warning: 'void AsyncWebServerRequest::send_P(int, const String&, const char*, AwsTemplateProcessor)' is deprecated: Replaced by send(int code, const String& contentType, const char* content = asyncsrv::empty, AwsTemplateProcessor callback = nullptr) [-Wdeprecated-declarations]
+     request->send_P(200, "text/html", index_html);
+                                                 ^
+In file included from src/features/web/EvilPortal.h:6,
+                 from src/features/wifi/WiFiScan.h:26,
+                 from src/features/wifi/WiFiScan.cpp:2:
+.pio/libdeps/esp32_marauder_cyd_2usb/ESPAsyncWebServer/src/ESPAsyncWebServer.h:350:10: note: declared here
+     void send_P(int code, const String& contentType, PGM_P content, AwsTemplateProcessor callback = nullptr) {
+          ^~~~~~
+In file included from src/features/wifi/WiFiScan.cpp:2:
+src/features/wifi/WiFiScan.h: At global scope:
+src/features/wifi/WiFiScan.h:352:20: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+     char* prefix = "G";
+                    ^~~
+In file included from src/features/wifi/WiFiScan.cpp:2:
+src/features/wifi/WiFiScan.h:695:5: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+     };
+     ^
+src/features/wifi/WiFiScan.h:695:5: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+src/features/wifi/WiFiScan.h:695:5: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+src/features/wifi/WiFiScan.h:695:5: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+In file included from src/features/menu/MenuFunctions.h:20,
+                 from src/features/cli/CommandLine.h:9,
+                 from src/main.cpp:48:
+src/features/menu/../wifi/WiFiScan.h: At global scope:
+src/features/menu/../wifi/WiFiScan.h:352:20: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+     char* prefix = "G";
+                    ^~~
+In file included from src/features/menu/MenuFunctions.h:20,
+                 from src/features/cli/CommandLine.h:9,
+                 from src/main.cpp:48:
+src/features/menu/../wifi/WiFiScan.h:695:5: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+     };
+     ^
+src/features/menu/../wifi/WiFiScan.h:695:5: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+src/features/menu/../wifi/WiFiScan.h:695:5: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+src/features/menu/../wifi/WiFiScan.h:695:5: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+src/features/wifi/WiFiScan.cpp: In member function 'bool WiFiScan::addSSID(String)':
+src/features/wifi/WiFiScan.cpp:1849:28: warning: narrowing conversion of 'random(((long int)1), ((long int)12))' from 'long int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+     ssid s = {essid, random(1, 12), {random(256), random(256), random(256), random(256), random(256), random(256)}, false};
+                      ~~~~~~^~~~~~~
+src/features/wifi/WiFiScan.cpp:1849:44: warning: narrowing conversion of 'random(((long int)256))' from 'long int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+     ssid s = {essid, random(1, 12), {random(256), random(256), random(256), random(256), random(256), random(256)}, false};
+                                      ~~~~~~^~~~~
+src/features/wifi/WiFiScan.cpp:1849:57: warning: narrowing conversion of 'random(((long int)256))' from 'long int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+     ssid s = {essid, random(1, 12), {random(256), random(256), random(256), random(256), random(256), random(256)}, false};
+                                                   ~~~~~~^~~~~
+src/features/wifi/WiFiScan.cpp:1849:70: warning: narrowing conversion of 'random(((long int)256))' from 'long int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+     ssid s = {essid, random(1, 12), {random(256), random(256), random(256), random(256), random(256), random(256)}, false};
+                                                                ~~~~~~^~~~~
+src/features/wifi/WiFiScan.cpp:1849:83: warning: narrowing conversion of 'random(((long int)256))' from 'long int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+     ssid s = {essid, random(1, 12), {random(256), random(256), random(256), random(256), random(256), random(256)}, false};
+                                                                             ~~~~~~^~~~~
+src/features/wifi/WiFiScan.cpp:1849:96: warning: narrowing conversion of 'random(((long int)256))' from 'long int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+     ssid s = {essid, random(1, 12), {random(256), random(256), random(256), random(256), random(256), random(256)}, false};
+                                                                                          ~~~~~~^~~~~
+src/features/wifi/WiFiScan.cpp:1849:109: warning: narrowing conversion of 'random(((long int)256))' from 'long int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+     ssid s = {essid, random(1, 12), {random(256), random(256), random(256), random(256), random(256), random(256)}, false};
+                                                                                                       ~~~~~~^~~~~
+src/features/wifi/WiFiScan.cpp: In member function 'int WiFiScan::generateSSIDs(int)':
+src/features/wifi/WiFiScan.cpp:1868:30: warning: narrowing conversion of 'random(((long int)1), ((long int)12))' from 'long int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+       ssid s = {essid, random(1, 12), {random(256), random(256), random(256), random(256), random(256), random(256)}, false};
+                        ~~~~~~^~~~~~~
+src/features/wifi/WiFiScan.cpp:1868:46: warning: narrowing conversion of 'random(((long int)256))' from 'long int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+       ssid s = {essid, random(1, 12), {random(256), random(256), random(256), random(256), random(256), random(256)}, false};
+                                        ~~~~~~^~~~~
+src/features/wifi/WiFiScan.cpp:1868:59: warning: narrowing conversion of 'random(((long int)256))' from 'long int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+       ssid s = {essid, random(1, 12), {random(256), random(256), random(256), random(256), random(256), random(256)}, false};
+                                                     ~~~~~~^~~~~
+src/features/wifi/WiFiScan.cpp:1868:72: warning: narrowing conversion of 'random(((long int)256))' from 'long int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+       ssid s = {essid, random(1, 12), {random(256), random(256), random(256), random(256), random(256), random(256)}, false};
+                                                                  ~~~~~~^~~~~
+src/features/wifi/WiFiScan.cpp:1868:85: warning: narrowing conversion of 'random(((long int)256))' from 'long int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+       ssid s = {essid, random(1, 12), {random(256), random(256), random(256), random(256), random(256), random(256)}, false};
+                                                                               ~~~~~~^~~~~
+src/features/wifi/WiFiScan.cpp:1868:98: warning: narrowing conversion of 'random(((long int)256))' from 'long int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+       ssid s = {essid, random(1, 12), {random(256), random(256), random(256), random(256), random(256), random(256)}, false};
+                                                                                            ~~~~~~^~~~~
+src/features/wifi/WiFiScan.cpp:1868:111: warning: narrowing conversion of 'random(((long int)256))' from 'long int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+       ssid s = {essid, random(1, 12), {random(256), random(256), random(256), random(256), random(256), random(256)}, false};
+                                                                                                         ~~~~~~^~~~~
+src/features/wifi/WiFiScan.cpp: In member function 'void WiFiScan::RunAPInfo(uint16_t, bool)':
+src/features/wifi/WiFiScan.cpp:4056:10: warning: switch condition has boolean value [-Wswitch-bool]
+   switch (wps) {
+          ^
+src/features/wifi/WiFiScan.cpp:4092:14: warning: switch condition has boolean value [-Wswitch-bool]
+       switch (wps) {
+              ^
+src/features/wifi/WiFiScan.cpp: In static member function 'static void WiFiScan::apSnifferCallback(void*, wifi_promiscuous_pkt_type_t)':
+src/features/wifi/WiFiScan.cpp:6489:50: warning: narrowing conversion of '(unsigned int)snifferPacket->wifi_promiscuous_pkt_t::rx_ctrl.wifi_pkt_rx_ctrl_t::channel' from 'unsigned int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+                           snifferPacket->rx_ctrl.channel,
+                           ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+src/features/wifi/WiFiScan.cpp:6498:50: warning: narrowing conversion of '(int)snifferPacket->wifi_promiscuous_pkt_t::rx_ctrl.wifi_pkt_rx_ctrl_t::rssi' from 'int' to 'int8_t' {aka 'signed char'} inside { } [-Wnarrowing]
+                           snifferPacket->rx_ctrl.rssi,
+                           ~~~~~~~~~~~~~~~~~~~~~~~^~~~
+src/features/wifi/WiFiScan.cpp: In static member function 'static void WiFiScan::stationSnifferCallback(void*, wifi_promiscuous_pkt_type_t)':
+src/features/wifi/WiFiScan.cpp:8335:27: warning: narrowing conversion of 'ap_index' from 'int' to 'uint16_t' {aka 'short unsigned int'} inside { } [-Wnarrowing]
+                   ap_index};
+                           ^
+src/features/wifi/WiFiScan.cpp: In member function 'char* WiFiScan::stringToChar(String)':
+src/features/wifi/WiFiScan.cpp:10580:8: warning: address of local variable 'buf' returned [-Wreturn-local-addr]
+   char buf[string.length() + 1] = {};
+        ^~~
+src/features/wifi/WiFiScan.cpp: In member function 'void WiFiScan::main(uint32_t)':
+src/features/wifi/WiFiScan.cpp:11853:92: warning: narrowing conversion of 'random(((long int)1), ((long int)12))' from 'long int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+           this->broadcastCustomBeacon(currentTime, ssid{access_points->get(i).essid, random(1, 12), {random(256),
+                                                                                      ~~~~~~^~~~~~~
+src/features/wifi/WiFiScan.cpp:11853:108: warning: narrowing conversion of 'random(((long int)256))' from 'long int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+           this->broadcastCustomBeacon(currentTime, ssid{access_points->get(i).essid, random(1, 12), {random(256),
+                                                                                                      ~~~~~~^~~~~
+src/features/wifi/WiFiScan.cpp:11854:107: warning: narrowing conversion of 'random(((long int)256))' from 'long int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+                                                                                                     random(256),
+                                                                                                     ~~~~~~^~~~~
+src/features/wifi/WiFiScan.cpp:11855:107: warning: narrowing conversion of 'random(((long int)256))' from 'long int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+                                                                                                     random(256),
+                                                                                                     ~~~~~~^~~~~
+src/features/wifi/WiFiScan.cpp:11856:107: warning: narrowing conversion of 'random(((long int)256))' from 'long int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+                                                                                                     random(256),
+                                                                                                     ~~~~~~^~~~~
+src/features/wifi/WiFiScan.cpp:11857:107: warning: narrowing conversion of 'random(((long int)256))' from 'long int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+                                                                                                     random(256),
+                                                                                                     ~~~~~~^~~~~
+src/features/wifi/WiFiScan.cpp:11858:107: warning: narrowing conversion of 'random(((long int)256))' from 'long int' to 'uint8_t' {aka 'unsigned char'} inside { } [-Wnarrowing]
+                                                                                                     random(256)}});
+                                                                                                     ~~~~~~^~~~~
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLEAddress.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLEAdvertisedDevice.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLEAdvertisementData.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLEAdvertising.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLEAttValue.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLEBeacon.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLECharacteristic.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLEClient.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLEDescriptor.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLEDevice.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLEEddystoneTLM.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLEExtAdvertising.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLEHIDDevice.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLEL2CAPChannel.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLEL2CAPServer.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLERemoteCharacteristic.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLERemoteDescriptor.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLERemoteService.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLERemoteValueAttribute.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLEScan.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLEServer.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLEService.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLEUUID.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/NimBLEUtils.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/esp_port/esp-hci/src/esp_nimble_hci.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/esp_port/esp-hci/src/na_hci_driver.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/esp_port/esp-hci/src/na_hci_transport.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/esp_port/port/src/exp_nimble_mem.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/ext/tinycrypt/src/aes_decrypt.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/ext/tinycrypt/src/aes_encrypt.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/ext/tinycrypt/src/cbc_mode.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/ext/tinycrypt/src/ccm_mode.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/ext/tinycrypt/src/cmac_mode.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/ext/tinycrypt/src/ctr_mode.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/ext/tinycrypt/src/ctr_prng.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/ext/tinycrypt/src/ecc.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/ext/tinycrypt/src/ecc_dh.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/ext/tinycrypt/src/ecc_dsa.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/ext/tinycrypt/src/ecc_platform_specific.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/ext/tinycrypt/src/hmac.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/ext/tinycrypt/src/hmac_prng.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/ext/tinycrypt/src/sha256.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/ext/tinycrypt/src/utils.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_adv.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_conn.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_conn_hci.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_crypto.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_ctrl.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_dtm.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_hci.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_hci_ev.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_hci_supp_cmd.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_hci_vs.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_iso.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_iso_big.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_isoal.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_pdu.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_rand.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_resolv.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_rfmgmt.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_scan.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_scan_aux.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_sched.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_sync.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_trace.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_utils.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/controller/src/ble_ll_whitelist.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/drivers/nrf51/src/ble_hw.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/drivers/nrf51/src/ble_phy.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/drivers/nrf5x/src/ble_hw.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/drivers/nrf5x/src/ble_phy.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/drivers/nrf5x/src/ble_phy_trace.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/drivers/nrf5x/src/nrf52/phy.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/drivers/nrf5x/src/nrf53/phy.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/access.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/adv.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/adv_ext.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/adv_legacy.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/aes-ccm.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/app_keys.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/beacon.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/cdb.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/cfg.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/cfg_cli.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/cfg_srv.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/crypto.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/friend.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/glue.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/health_cli.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/health_srv.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/heartbeat.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/light_model.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/lpn.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/mesh.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/model_cli.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/model_srv.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/msg.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/net.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/pb_adv.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/pb_gatt.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/pb_gatt_srv.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/prov.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/prov_device.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/provisioner.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/proxy.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/proxy_msg.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/proxy_srv.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/rpl.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/settings.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/shell.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/subnet.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/testing.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/mesh/src/transport.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/services/gap/src/ble_svc_gap.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/services/gatt/src/ble_svc_gatt.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_aes_ccm.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_att.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_att_clt.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_att_cmd.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_att_svr.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_dtm.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_ead.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_eatt.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_eddystone.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_gap.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_gattc.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_gattc_cache.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_gattc_cache_conn.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_gatts.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_gatts_lcl.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_hs.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_hs_adv.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_hs_atomic.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_hs_cfg.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_hs_conn.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_hs_flow.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_hs_hci.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_hs_hci_cmd.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_hs_hci_evt.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_hs_hci_util.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_hs_id.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_hs_log.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_hs_mbuf.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_hs_misc.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_hs_mqueue.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_hs_periodic_sync.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_hs_pvcy.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_hs_resolv.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_hs_shutdown.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_hs_startup.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_hs_stop.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_ibeacon.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_l2cap.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_l2cap_coc.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_l2cap_sig.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_l2cap_sig_cmd.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_sm.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_sm_alg.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_sm_cmd.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_sm_lgcy.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_sm_sc.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_store.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_store_util.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/src/ble_uuid.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/store/config/src/ble_store_config.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/store/config/src/ble_store_config_conf.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/store/config/src/ble_store_nvs.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/store/ram/src/ble_store_ram.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/host/util/src/addr.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/transport/common/hci_h4/src/hci_h4.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/transport/common/hci_ipc/src/hci_ipc.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/transport/esp_ipc/src/hci_esp_ipc.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/transport/esp_ipc_legacy/src/hci_esp_ipc_legacy.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/transport/nrf5340/src/nrf5340_ble_hci.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/nimble/transport/src/transport.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/porting/nimble/src/endian.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/porting/nimble/src/hal_timer.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/porting/nimble/src/mem.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/porting/nimble/src/nimble_port.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/porting/nimble/src/os_cputime.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/porting/nimble/src/os_cputime_pwr2.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/porting/nimble/src/os_mbuf.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/porting/nimble/src/os_mempool.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/porting/nimble/src/os_msys_init.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/porting/npl/freertos/src/nimble_port_freertos.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib91b/NimBLE-Arduino/nimble/porting/npl/freertos/src/npl_os_freertos.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/libb7c/SPI/SPI.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib5eb/FS/FS.cpp.o
+Archiving .pio/build/esp32_marauder_cyd_2usb/lib91b/libNimBLE-Arduino.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib5eb/FS/vfs_api.cpp.o
+Indexing .pio/build/esp32_marauder_cyd_2usb/lib91b/libNimBLE-Arduino.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib0cd/SPIFFS/SPIFFS.cpp.o
+Archiving .pio/build/esp32_marauder_cyd_2usb/libb7c/libSPI.a
+Indexing .pio/build/esp32_marauder_cyd_2usb/libb7c/libSPI.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib374/LittleFS/LittleFS.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/liba12/TFT_eSPI/TFT_eSPI.cpp.o
+Archiving .pio/build/esp32_marauder_cyd_2usb/lib0cd/libSPIFFS.a
+Archiving .pio/build/esp32_marauder_cyd_2usb/lib5eb/libFS.a
+Indexing .pio/build/esp32_marauder_cyd_2usb/lib0cd/libSPIFFS.a
+Indexing .pio/build/esp32_marauder_cyd_2usb/lib5eb/libFS.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/libdec/Adafruit NeoPixel/Adafruit_NeoPixel.cpp.o
+Archiving .pio/build/esp32_marauder_cyd_2usb/lib374/libLittleFS.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/libdec/Adafruit NeoPixel/Adafruit_Neopixel_RP2.cpp.o
+Indexing .pio/build/esp32_marauder_cyd_2usb/lib374/libLittleFS.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/libdec/Adafruit NeoPixel/esp.c.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/libdec/Adafruit NeoPixel/esp8266.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/libdec/Adafruit NeoPixel/kendyte_k210.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/libdec/Adafruit NeoPixel/psoc6.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib706/SD/SD.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib706/SD/sd_diskio.cpp.o
+Archiving .pio/build/esp32_marauder_cyd_2usb/libdec/libAdafruit NeoPixel.a
+Indexing .pio/build/esp32_marauder_cyd_2usb/libdec/libAdafruit NeoPixel.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib706/SD/sd_diskio_crc.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib77f/JPEGDecoder/JPEGDecoder.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib77f/JPEGDecoder/picojpeg.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Archiving .pio/build/esp32_marauder_cyd_2usb/lib706/libSD.a
+Indexing .pio/build/esp32_marauder_cyd_2usb/lib706/libSD.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/libc83/MicroNMEA/MicroNMEA.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/libbb1/XPT2046_Touchscreen/XPT2046_Touchscreen.cpp.o
+Archiving .pio/build/esp32_marauder_cyd_2usb/lib77f/libJPEGDecoder.a
+Indexing .pio/build/esp32_marauder_cyd_2usb/lib77f/libJPEGDecoder.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib85e/WiFi/WiFi.cpp.o
+Archiving .pio/build/esp32_marauder_cyd_2usb/libc83/libMicroNMEA.a
+Indexing .pio/build/esp32_marauder_cyd_2usb/libc83/libMicroNMEA.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib85e/WiFi/WiFiAP.cpp.o
+Archiving .pio/build/esp32_marauder_cyd_2usb/libbb1/libXPT2046_Touchscreen.a
+Indexing .pio/build/esp32_marauder_cyd_2usb/libbb1/libXPT2046_Touchscreen.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib85e/WiFi/WiFiClient.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib85e/WiFi/WiFiGeneric.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib85e/WiFi/WiFiMulti.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib85e/WiFi/WiFiSTA.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib85e/WiFi/WiFiScan.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib85e/WiFi/WiFiServer.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib85e/WiFi/WiFiUdp.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib6b6/ESP32Ping/ESP32Ping.cpp.o
+Archiving .pio/build/esp32_marauder_cyd_2usb/liba12/libTFT_eSPI.a
+Indexing .pio/build/esp32_marauder_cyd_2usb/liba12/libTFT_eSPI.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib6b6/ESP32Ping/ping.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib548/Wire/Wire.cpp.o
+Archiving .pio/build/esp32_marauder_cyd_2usb/lib85e/libWiFi.a
+Indexing .pio/build/esp32_marauder_cyd_2usb/lib85e/libWiFi.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib315/XPowersLib/XPowersLibInterface.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib8ca/Adafruit BusIO/Adafruit_BusIO_Register.cpp.o
+Archiving .pio/build/esp32_marauder_cyd_2usb/lib6b6/libESP32Ping.a
+Indexing .pio/build/esp32_marauder_cyd_2usb/lib6b6/libESP32Ping.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib8ca/Adafruit BusIO/Adafruit_GenericDevice.cpp.o
+Archiving .pio/build/esp32_marauder_cyd_2usb/lib548/libWire.a
+Indexing .pio/build/esp32_marauder_cyd_2usb/lib548/libWire.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib8ca/Adafruit BusIO/Adafruit_I2CDevice.cpp.o
+Archiving .pio/build/esp32_marauder_cyd_2usb/lib315/libXPowersLib.a
+Indexing .pio/build/esp32_marauder_cyd_2usb/lib315/libXPowersLib.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib8ca/Adafruit BusIO/Adafruit_SPIDevice.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib938/Adafruit MAX1704X/Adafruit_MAX1704X.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib7ba/ghostl/ghostl/FastScheduler.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/libadc/EspSoftwareSerial/SoftwareSerial.cpp.o
+Archiving .pio/build/esp32_marauder_cyd_2usb/lib8ca/libAdafruit BusIO.a
+Indexing .pio/build/esp32_marauder_cyd_2usb/lib8ca/libAdafruit BusIO.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib62b/AsyncTCP@src-7fb2940bccb78b8d2de6915ae328b7fc/AsyncTCP.cpp.o
+Archiving .pio/build/esp32_marauder_cyd_2usb/lib938/libAdafruit MAX1704X.a
+Indexing .pio/build/esp32_marauder_cyd_2usb/lib938/libAdafruit MAX1704X.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib7a5/WebServer/Parsing.cpp.o
+Archiving .pio/build/esp32_marauder_cyd_2usb/lib7ba/libghostl.a
+Indexing .pio/build/esp32_marauder_cyd_2usb/lib7ba/libghostl.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib7a5/WebServer/WebServer.cpp.o
+Archiving .pio/build/esp32_marauder_cyd_2usb/libadc/libEspSoftwareSerial.a
+Indexing .pio/build/esp32_marauder_cyd_2usb/libadc/libEspSoftwareSerial.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib7a5/WebServer/detail/mimetable.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/libef0/ESPAsyncWebServer/AsyncEventSource.cpp.o
+Archiving .pio/build/esp32_marauder_cyd_2usb/lib62b/libAsyncTCP@src-7fb2940bccb78b8d2de6915ae328b7fc.a
+Indexing .pio/build/esp32_marauder_cyd_2usb/lib62b/libAsyncTCP@src-7fb2940bccb78b8d2de6915ae328b7fc.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/libef0/ESPAsyncWebServer/AsyncJson.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/libef0/ESPAsyncWebServer/AsyncMessagePack.cpp.o
+Archiving .pio/build/esp32_marauder_cyd_2usb/lib7a5/libWebServer.a
+Indexing .pio/build/esp32_marauder_cyd_2usb/lib7a5/libWebServer.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/libef0/ESPAsyncWebServer/AsyncWebHeader.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/libef0/ESPAsyncWebServer/AsyncWebSocket.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/libef0/ESPAsyncWebServer/BackPort_SHA1Builder.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/libef0/ESPAsyncWebServer/ChunkPrint.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/libef0/ESPAsyncWebServer/Middleware.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/libef0/ESPAsyncWebServer/WebAuthentication.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/libef0/ESPAsyncWebServer/WebHandlers.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/libef0/ESPAsyncWebServer/WebRequest.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/libef0/ESPAsyncWebServer/WebResponses.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/libef0/ESPAsyncWebServer/WebServer.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib2f9/Update/HttpsOTAUpdate.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/lib2f9/Update/Updater.cpp.o
+Archiving .pio/build/esp32_marauder_cyd_2usb/lib2f9/libUpdate.a
+Indexing .pio/build/esp32_marauder_cyd_2usb/lib2f9/libUpdate.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/libf63/DNSServer/DNSServer.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/Esp.cpp.o
+Archiving .pio/build/esp32_marauder_cyd_2usb/libef0/libESPAsyncWebServer.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/FirmwareMSC.cpp.o
+Indexing .pio/build/esp32_marauder_cyd_2usb/libef0/libESPAsyncWebServer.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/FunctionalInterrupt.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/HWCDC.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/HardwareSerial.cpp.o
+Archiving .pio/build/esp32_marauder_cyd_2usb/libf63/libDNSServer.a
+Indexing .pio/build/esp32_marauder_cyd_2usb/libf63/libDNSServer.a
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/IPAddress.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/IPv6Address.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/MD5Builder.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/Print.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/Stream.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/StreamString.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/Tone.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/USB.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/USBCDC.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/USBMSC.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/WMath.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/WString.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/base64.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/cbuf.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/esp32-hal-adc.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/esp32-hal-bt.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/esp32-hal-cpu.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/esp32-hal-dac.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/esp32-hal-gpio.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/esp32-hal-i2c-slave.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/esp32-hal-i2c.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/esp32-hal-ledc.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/esp32-hal-matrix.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/esp32-hal-misc.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/esp32-hal-psram.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/esp32-hal-rgb-led.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/esp32-hal-rmt.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/esp32-hal-sigmadelta.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/esp32-hal-spi.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/esp32-hal-time.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/esp32-hal-timer.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/esp32-hal-tinyusb.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/esp32-hal-touch.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/esp32-hal-uart.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/firmware_msc_fat.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/libb64/cdecode.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/libb64/cencode.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/main.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/stdlib_noniso.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/wiring_pulse.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Compiling .pio/build/esp32_marauder_cyd_2usb/FrameworkArduino/wiring_shift.c.o
+cc1: warning: command line option '-fpermissive' is valid for C++/ObjC++ but not for C
+Archiving .pio/build/esp32_marauder_cyd_2usb/libFrameworkArduino.a
+Indexing .pio/build/esp32_marauder_cyd_2usb/libFrameworkArduino.a
+Linking .pio/build/esp32_marauder_cyd_2usb/firmware.elf
+Retrieving maximum program size .pio/build/esp32_marauder_cyd_2usb/firmware.elf
+Checking size .pio/build/esp32_marauder_cyd_2usb/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [==        ]  23.6% (used 77456 bytes from 327680 bytes)
+Flash: [========  ]  77.6% (used 1526229 bytes from 1966080 bytes)
+Building .pio/build/esp32_marauder_cyd_2usb/firmware.bin
+esptool.py v4.9.0
+Creating esp32 image...
+Merged 27 ELF sections
+Successfully created esp32 image.
+========================= [SUCCESS] Took 79.48 seconds =========================

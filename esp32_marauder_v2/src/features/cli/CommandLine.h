@@ -11,6 +11,8 @@
 #endif
 
 #include "WiFiScan.h"
+#include <LinkedList.h>
+#include "../web/EvilPortal.h"
 //#include "Web.h"
 #ifdef HAS_SD
   #include "SDInterface.h"
