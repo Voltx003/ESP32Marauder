@@ -1,8 +1,10 @@
 #include "MenuFunctions.h"
 #include "lang_var.h"
+#include "../wifi/WiFiScan.h"
 
 #ifdef HAS_SCREEN
 
+extern WiFiScan wifi_scan_obj;
 extern const unsigned char menu_icons[][66];
 
 MenuFunctions::MenuFunctions()
@@ -3376,7 +3378,7 @@ float MenuFunctions::graphScaleCheck(const int16_t array[TFT_WIDTH]) {
   return 1.0;
 }
 
-float MenuFunctions::graphScaleCheckSmall(const uint8_t array[CHAN_PER_PAGE]) {
+float MenuFunctions::graphScaleCheckSmall(const uint8_t *array) {
   uint8_t maxValue = 0;
 
   // Iterate through the array to find the highest value

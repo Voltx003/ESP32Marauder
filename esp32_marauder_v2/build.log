@@ -1,0 +1,1235 @@
+Processing esp32_marauder_cyd_2usb (board: esp32dev; platform: espressif32; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32dev.html
+PLATFORM: Espressif 32 (6.12.0) > Espressif ESP32 Dev Module
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES:
+ - framework-arduinoespressif32 @ 3.20017.241212+sha.dcc1105b
+ - tool-esptoolpy @ 2.40900.250804 (4.9.0)
+ - toolchain-xtensa-esp32 @ 8.4.0+2021r2-patch5
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 53 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- NimBLE-Arduino @ 1.4.3
+|-- TFT_eSPI @ 2.5.43
+|-- Adafruit NeoPixel @ 1.15.3
+|-- ArduinoJson @ 6.21.5
+|-- JPEGDecoder @ 1.8.1
+|-- LinkedList @ 0.0.0-alpha+sha.dac3874d28
+|-- MicroNMEA @ 2.0.6
+|-- XPT2046_Touchscreen @ 0.0.0-alpha+sha.26b691b2c8
+|-- ESP32Ping @ 1.7.0
+|-- XPowersLib @ 0.2.9
+|-- Adafruit MAX1704X @ 1.0.3
+|-- WiFi @ 2.0.0
+|-- Wire @ 2.0.0
+|-- SPIFFS @ 2.0.0
+|-- FS @ 2.0.0
+|-- SPI @ 2.0.0
+|-- SD @ 2.0.0
+|-- Update @ 2.0.0
+|-- DNSServer @ 2.0.0
+Building in release mode
+Compiling .pio/build/esp32_marauder_cyd_2usb/src/features/cli/CommandLine.cpp.o
+Compiling .pio/build/esp32_marauder_cyd_2usb/src/features/display/Display.cpp.o
+In file included from src/features/cli/CommandLine.h:6,
+                 from src/features/cli/CommandLine.cpp:1:
+src/core/configs.h:10: warning: "MARAUDER_CYD_2USB" redefined
+   #define MARAUDER_CYD_2USB
+
+<command-line>: note: this is the location of the previous definition
+Compiling .pio/build/esp32_marauder_cyd_2usb/src/features/gps/GpsInterface.cpp.o
+In file included from src/features/display/Display.h:6,
+                 from src/features/display/Display.cpp:1:
+src/core/configs.h:10: warning: "MARAUDER_CYD_2USB" redefined
+   #define MARAUDER_CYD_2USB
+
+<command-line>: note: this is the location of the previous definition
+Compiling .pio/build/esp32_marauder_cyd_2usb/src/features/led/FlipperLED.cpp.o
+In file included from src/features/led/FlipperLED.h:6,
+                 from src/features/led/FlipperLED.cpp:1:
+src/core/configs.h:10: warning: "MARAUDER_CYD_2USB" redefined
+   #define MARAUDER_CYD_2USB
+
+<command-line>: note: this is the location of the previous definition
+In file included from src/features/gps/GpsInterface.cpp:1:
+src/features/gps/GpsInterface.h:7:10: fatal error: SoftwareSerial.h: No such file or directory
+
+************************************************************************
+* Looking for SoftwareSerial.h dependency? Check our library registry!
+*
+* CLI  > platformio lib search "header:SoftwareSerial.h"
+* Web  > https://registry.platformio.org/search?q=header:SoftwareSerial.h
+*
+************************************************************************
+
+ #include <SoftwareSerial.h>
+          ^~~~~~~~~~~~~~~~~~
+compilation terminated.
+*** [.pio/build/esp32_marauder_cyd_2usb/src/features/gps/GpsInterface.cpp.o] Error 1
+src/features/display/Display.cpp: In member function 'void Display::RunSetup()':
+src/features/display/Display.cpp:167:43: error: no matching function for call to 'XPT2046_Touchscreen::begin(SPIClass&)'
+     this->touchscreen.begin(touchscreenSPI);
+                                           ^
+In file included from src/features/display/Display.h:23,
+                 from src/features/display/Display.cpp:1:
+.pio/libdeps/esp32_marauder_cyd_2usb/XPT2046_Touchscreen/XPT2046_Touchscreen.h:46:7: note: candidate: 'bool XPT2046_Touchscreen::begin()'
+  bool begin();
+       ^~~~~
+.pio/libdeps/esp32_marauder_cyd_2usb/XPT2046_Touchscreen/XPT2046_Touchscreen.h:46:7: note:   candidate expects 0 arguments, 1 provided
+src/features/display/Display.cpp: In member function 'void Display::tftDrawXScaleButtons(byte)':
+src/features/display/Display.cpp:275:26: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+                         2);
+                          ^
+src/features/display/Display.cpp:285:26: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+                         2);
+                          ^
+src/features/display/Display.cpp: In member function 'void Display::tftDrawYScaleButtons(byte)':
+src/features/display/Display.cpp:308:26: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+                         2);
+                          ^
+src/features/display/Display.cpp:318:26: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+                         2);
+                          ^
+src/features/display/Display.cpp: In member function 'void Display::tftDrawChannelScaleButtons(int, bool)':
+src/features/display/Display.cpp:342:28: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+                           2);
+                            ^
+src/features/display/Display.cpp:352:28: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+                           2);
+                            ^
+src/features/display/Display.cpp:365:28: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+                           2);
+                            ^
+src/features/display/Display.cpp:375:28: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+                           2);
+                            ^
+src/features/display/Display.cpp: In member function 'void Display::tftDrawExitScaleButtons(bool)':
+src/features/display/Display.cpp:401:24: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+                       2);
+                        ^
+src/features/display/Display.cpp:414:24: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+                       2);
+                        ^
+*** [.pio/build/esp32_marauder_cyd_2usb/src/features/display/Display.cpp.o] Error 1
+In file included from src/features/cli/CommandLine.h:9,
+                 from src/features/cli/CommandLine.cpp:1:
+src/features/menu/MenuFunctions.h:44:8: error: 'WiFiScan' does not name a type; did you mean 'WiFiScanClass'?
+ extern WiFiScan wifi_scan_obj;
+        ^~~~~~~~
+        WiFiScanClass
+src/features/menu/MenuFunctions.h:211:54: error: 'MAX_CHANNEL' was not declared in this scope
+       float graphScaleCheckSmall(const uint8_t array[MAX_CHANNEL]);
+                                                      ^~~~~~~~~~~
+src/features/menu/MenuFunctions.h:211:54: note: suggested alternative: 'MAX_CANON'
+       float graphScaleCheckSmall(const uint8_t array[MAX_CHANNEL]);
+                                                      ^~~~~~~~~~~
+                                                      MAX_CANON
+In file included from src/features/cli/CommandLine.cpp:1:
+src/features/cli/CommandLine.h:26:8: error: 'WiFiScan' does not name a type; did you mean 'WiFiScanClass'?
+ extern WiFiScan wifi_scan_obj;
+        ^~~~~~~~
+        WiFiScanClass
+src/features/cli/CommandLine.h:33:19: error: 'AccessPoint' was not declared in this scope
+ extern LinkedList<AccessPoint>* access_points;
+                   ^~~~~~~~~~~
+src/features/cli/CommandLine.h:33:30: error: template argument 1 is invalid
+ extern LinkedList<AccessPoint>* access_points;
+                              ^
+src/features/cli/CommandLine.h:34:19: error: 'AirTag' was not declared in this scope
+ extern LinkedList<AirTag>* airtags;
+                   ^~~~~~
+src/features/cli/CommandLine.h:34:25: error: template argument 1 is invalid
+ extern LinkedList<AirTag>* airtags;
+                         ^
+src/features/cli/CommandLine.h:35:19: error: 'ssid' was not declared in this scope
+ extern LinkedList<ssid>* ssids;
+                   ^~~~
+src/features/cli/CommandLine.h:35:19: note: suggested alternative: 'setsid'
+ extern LinkedList<ssid>* ssids;
+                   ^~~~
+                   setsid
+src/features/cli/CommandLine.h:35:23: error: template argument 1 is invalid
+ extern LinkedList<ssid>* ssids;
+                       ^
+src/features/cli/CommandLine.h:36:19: error: 'Station' was not declared in this scope
+ extern LinkedList<Station>* stations;
+                   ^~~~~~~
+src/features/cli/CommandLine.h:36:19: note: suggested alternative: 'static'
+ extern LinkedList<Station>* stations;
+                   ^~~~~~~
+                   static
+src/features/cli/CommandLine.h:36:26: error: template argument 1 is invalid
+ extern LinkedList<Station>* stations;
+                          ^
+src/features/cli/CommandLine.h:38:19: error: 'ProbeReqSsid' was not declared in this scope
+ extern LinkedList<ProbeReqSsid>* probe_req_ssids;
+                   ^~~~~~~~~~~~
+src/features/cli/CommandLine.h:38:31: error: template argument 1 is invalid
+ extern LinkedList<ProbeReqSsid>* probe_req_ssids;
+                               ^
+src/features/cli/CommandLine.cpp: In member function 'bool CommandLine::apSelected()':
+src/features/cli/CommandLine.cpp:101:38: error: request for member 'size' in '* access_points', which is of non-class type 'int'
+   for (int i = 0; i < access_points->size(); i++) {
+                                      ^~~~
+src/features/cli/CommandLine.cpp:102:24: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+     if (access_points->get(i).selected)
+                        ^~~
+src/features/cli/CommandLine.cpp: In member function 'bool CommandLine::hasSSIDs()':
+src/features/cli/CommandLine.cpp:110:14: error: request for member 'size' in '* ssids', which is of non-class type 'int'
+   if (ssids->size() == 0)
+              ^~~~
+src/features/cli/CommandLine.cpp: In member function 'void CommandLine::filterAccessPoints(String)':
+src/features/cli/CommandLine.cpp:153:38: error: request for member 'size' in '* access_points', which is of non-class type 'int'
+   for (int i = 0; i < access_points->size(); i++) {
+                                      ^~~~
+src/features/cli/CommandLine.cpp:163:28: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+         if (access_points->get(i).essid.equalsIgnoreCase(ssidEquals)) {
+                            ^~~
+src/features/cli/CommandLine.cpp:173:51: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+         String essid = toLowerCase(access_points->get(i).essid);
+                                                   ^~~
+src/features/cli/CommandLine.cpp:181:5: error: 'AccessPoint' was not declared in this scope
+     AccessPoint new_ap = access_points->get(i);
+     ^~~~~~~~~~~
+src/features/cli/CommandLine.cpp:181:5: note: suggested alternative: 'access_points'
+     AccessPoint new_ap = access_points->get(i);
+     ^~~~~~~~~~~
+     access_points
+src/features/cli/CommandLine.cpp:182:5: error: 'new_ap' was not declared in this scope
+     new_ap.selected = matchesFilter;
+     ^~~~~~
+src/features/cli/CommandLine.cpp:182:5: note: suggested alternative: 'get_sp'
+     new_ap.selected = matchesFilter;
+     ^~~~~~
+     get_sp
+src/features/cli/CommandLine.cpp:183:20: error: request for member 'set' in '* access_points', which is of non-class type 'int'
+     access_points->set(i, new_ap);
+                    ^~~
+src/features/cli/CommandLine.cpp: In member function 'void CommandLine::runCommand(String)':
+src/features/cli/CommandLine.cpp:198:6: error: 'wifi_scan_obj' was not declared in this scope
+   if(wifi_scan_obj.scanning() && wifi_scan_obj.currentScanMode == WIFI_SCAN_GPS_NMEA){
+      ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:198:6: note: suggested alternative: 'wifi_sta_info_t'
+   if(wifi_scan_obj.scanning() && wifi_scan_obj.currentScanMode == WIFI_SCAN_GPS_NMEA){
+      ^~~~~~~~~~~~~
+      wifi_sta_info_t
+src/features/cli/CommandLine.cpp:198:67: error: 'WIFI_SCAN_GPS_NMEA' was not declared in this scope
+   if(wifi_scan_obj.scanning() && wifi_scan_obj.currentScanMode == WIFI_SCAN_GPS_NMEA){
+                                                                   ^~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:198:67: note: suggested alternative: 'WIFI_SCAN_PROBE'
+   if(wifi_scan_obj.scanning() && wifi_scan_obj.currentScanMode == WIFI_SCAN_GPS_NMEA){
+                                                                   ^~~~~~~~~~~~~~~~~~
+                                                                   WIFI_SCAN_PROBE
+src/features/cli/CommandLine.cpp:204:62: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+   LinkedList<String> cmd_args = this->parseCommand(input, " ");
+                                                              ^
+src/features/cli/CommandLine.cpp:303:27: error: 'wifi_scan_obj' was not declared in this scope
+     uint8_t old_scan_mode=wifi_scan_obj.currentScanMode;
+                           ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:303:27: note: suggested alternative: 'wifi_sta_info_t'
+     uint8_t old_scan_mode=wifi_scan_obj.currentScanMode;
+                           ^~~~~~~~~~~~~
+                           wifi_sta_info_t
+src/features/cli/CommandLine.cpp:306:7: error: 'WiFi' was not declared in this scope
+       WiFi.disconnect(true);
+       ^~~~
+src/features/cli/CommandLine.cpp:306:7: note: suggested alternative: 'Wire'
+       WiFi.disconnect(true);
+       ^~~~
+       Wire
+src/features/cli/CommandLine.cpp:312:25: error: 'WIFI_SCAN_GPS_NMEA' was not declared in this scope
+     if(old_scan_mode == WIFI_SCAN_GPS_NMEA)
+                         ^~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:312:25: note: suggested alternative: 'WIFI_SCAN_PROBE'
+     if(old_scan_mode == WIFI_SCAN_GPS_NMEA)
+                         ^~~~~~~~~~~~~~~~~~
+                         WIFI_SCAN_PROBE
+src/features/cli/CommandLine.cpp:314:30: error: 'WIFI_SCAN_GPS_DATA' was not declared in this scope
+     else if(old_scan_mode == WIFI_SCAN_GPS_DATA)
+                              ^~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:314:30: note: suggested alternative: 'WIFI_SCAN_DONE_BIT'
+     else if(old_scan_mode == WIFI_SCAN_GPS_DATA)
+                              ^~~~~~~~~~~~~~~~~~
+                              WIFI_SCAN_DONE_BIT
+src/features/cli/CommandLine.cpp:327:11: error: 'gps_obj' was not declared in this scope
+       if (gps_obj.getGpsModuleStatus()) {
+           ^~~~~~~
+src/features/cli/CommandLine.cpp:327:11: note: suggested alternative: 'led_obj'
+       if (gps_obj.getGpsModuleStatus()) {
+           ^~~~~~~
+           led_obj
+src/features/cli/CommandLine.cpp:330:9: error: 'wifi_scan_obj' was not declared in this scope
+         wifi_scan_obj.currentScanMode = WIFI_SCAN_GPS_DATA;
+         ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:330:9: note: suggested alternative: 'wifi_sta_info_t'
+         wifi_scan_obj.currentScanMode = WIFI_SCAN_GPS_DATA;
+         ^~~~~~~~~~~~~
+         wifi_sta_info_t
+src/features/cli/CommandLine.cpp:330:41: error: 'WIFI_SCAN_GPS_DATA' was not declared in this scope
+         wifi_scan_obj.currentScanMode = WIFI_SCAN_GPS_DATA;
+                                         ^~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:330:41: note: suggested alternative: 'WIFI_SCAN_DONE_BIT'
+         wifi_scan_obj.currentScanMode = WIFI_SCAN_GPS_DATA;
+                                         ^~~~~~~~~~~~~~~~~~
+                                         WIFI_SCAN_DONE_BIT
+src/features/cli/CommandLine.cpp:340:11: error: 'gps_obj' was not declared in this scope
+       if (gps_obj.getGpsModuleStatus()) {
+           ^~~~~~~
+src/features/cli/CommandLine.cpp:340:11: note: suggested alternative: 'led_obj'
+       if (gps_obj.getGpsModuleStatus()) {
+           ^~~~~~~
+           led_obj
+src/features/cli/CommandLine.cpp:401:11: error: 'wifi_scan_obj' was not declared in this scope
+           wifi_scan_obj.currentScanMode = GPS_TRACKER;
+           ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:401:11: note: suggested alternative: 'wifi_sta_info_t'
+           wifi_scan_obj.currentScanMode = GPS_TRACKER;
+           ^~~~~~~~~~~~~
+           wifi_sta_info_t
+src/features/cli/CommandLine.cpp:401:43: error: 'GPS_TRACKER' was not declared in this scope
+           wifi_scan_obj.currentScanMode = GPS_TRACKER;
+                                           ^~~~~~~~~~~
+src/features/cli/CommandLine.cpp:401:43: note: suggested alternative: 'GPS_TRACKER_CMD'
+           wifi_scan_obj.currentScanMode = GPS_TRACKER;
+                                           ^~~~~~~~~~~
+                                           GPS_TRACKER_CMD
+src/features/cli/CommandLine.cpp:416:11: error: 'gps_obj' was not declared in this scope
+       if (gps_obj.getGpsModuleStatus()) {
+           ^~~~~~~
+src/features/cli/CommandLine.cpp:416:11: note: suggested alternative: 'led_obj'
+       if (gps_obj.getGpsModuleStatus()) {
+           ^~~~~~~
+           led_obj
+src/features/cli/CommandLine.cpp:421:9: error: 'wifi_scan_obj' was not declared in this scope
+         wifi_scan_obj.currentScanMode = WIFI_SCAN_GPS_NMEA;
+         ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:421:9: note: suggested alternative: 'wifi_sta_info_t'
+         wifi_scan_obj.currentScanMode = WIFI_SCAN_GPS_NMEA;
+         ^~~~~~~~~~~~~
+         wifi_sta_info_t
+src/features/cli/CommandLine.cpp:421:41: error: 'WIFI_SCAN_GPS_NMEA' was not declared in this scope
+         wifi_scan_obj.currentScanMode = WIFI_SCAN_GPS_NMEA;
+                                         ^~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:421:41: note: suggested alternative: 'WIFI_SCAN_PROBE'
+         wifi_scan_obj.currentScanMode = WIFI_SCAN_GPS_NMEA;
+                                         ^~~~~~~~~~~~~~~~~~
+                                         WIFI_SCAN_PROBE
+src/features/cli/CommandLine.cpp:474:22: error: 'wifi_scan_obj' was not declared in this scope
+       Serial.println(wifi_scan_obj.set_channel);
+                      ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:474:22: note: suggested alternative: 'wifi_sta_info_t'
+       Serial.println(wifi_scan_obj.set_channel);
+                      ^~~~~~~~~~~~~
+                      wifi_sta_info_t
+src/features/cli/CommandLine.cpp:477:7: error: 'wifi_scan_obj' was not declared in this scope
+       wifi_scan_obj.set_channel = cmd_args.get(ch_set + 1).toInt();
+       ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:477:7: note: suggested alternative: 'wifi_sta_info_t'
+       wifi_scan_obj.set_channel = cmd_args.get(ch_set + 1).toInt();
+       ^~~~~~~~~~~~~
+       wifi_sta_info_t
+src/features/cli/CommandLine.cpp:493:7: error: 'wifi_scan_obj' was not declared in this scope
+       wifi_scan_obj.RunClearAPs();
+       ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:493:7: note: suggested alternative: 'wifi_sta_info_t'
+       wifi_scan_obj.RunClearAPs();
+       ^~~~~~~~~~~~~
+       wifi_sta_info_t
+src/features/cli/CommandLine.cpp:500:7: error: 'wifi_scan_obj' was not declared in this scope
+       wifi_scan_obj.RunClearSSIDs();
+       ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:500:7: note: suggested alternative: 'wifi_sta_info_t'
+       wifi_scan_obj.RunClearSSIDs();
+       ^~~~~~~~~~~~~
+       wifi_sta_info_t
+src/features/cli/CommandLine.cpp:507:7: error: 'wifi_scan_obj' was not declared in this scope
+       wifi_scan_obj.RunClearStations();
+       ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:507:7: note: suggested alternative: 'wifi_sta_info_t'
+       wifi_scan_obj.RunClearStations();
+       ^~~~~~~~~~~~~
+       wifi_sta_info_t
+src/features/cli/CommandLine.cpp:551:8: error: 'wifi_scan_obj' was not declared in this scope
+   if (!wifi_scan_obj.scanning()) {
+        ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:551:8: note: suggested alternative: 'wifi_sta_info_t'
+   if (!wifi_scan_obj.scanning()) {
+        ^~~~~~~~~~~~~
+        wifi_sta_info_t
+src/features/cli/CommandLine.cpp:563:31: error: 'WIFI_SCAN_SIG_STREN' was not declared in this scope
+       wifi_scan_obj.StartScan(WIFI_SCAN_SIG_STREN, TFT_MAGENTA);
+                               ^~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:563:31: note: suggested alternative: 'WIFI_SCANNING_BIT'
+       wifi_scan_obj.StartScan(WIFI_SCAN_SIG_STREN, TFT_MAGENTA);
+                               ^~~~~~~~~~~~~~~~~~~
+                               WIFI_SCANNING_BIT
+src/features/cli/CommandLine.cpp:574:31: error: 'WIFI_SCAN_PACKET_RATE' was not declared in this scope
+       wifi_scan_obj.StartScan(WIFI_SCAN_PACKET_RATE, TFT_ORANGE);
+                               ^~~~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:574:31: note: suggested alternative: 'WIFI_SCAN_DONE_BIT'
+       wifi_scan_obj.StartScan(WIFI_SCAN_PACKET_RATE, TFT_ORANGE);
+                               ^~~~~~~~~~~~~~~~~~~~~
+                               WIFI_SCAN_DONE_BIT
+src/features/cli/CommandLine.cpp:579:13: error: 'gps_obj' was not declared in this scope
+         if (gps_obj.getGpsModuleStatus()) {
+             ^~~~~~~
+src/features/cli/CommandLine.cpp:579:13: note: suggested alternative: 'led_obj'
+         if (gps_obj.getGpsModuleStatus()) {
+             ^~~~~~~
+             led_obj
+src/features/cli/CommandLine.cpp:590:37: error: 'BT_SCAN_FLOCK_WARDRIVE' was not declared in this scope
+             wifi_scan_obj.StartScan(BT_SCAN_FLOCK_WARDRIVE, TFT_GREEN);
+                                     ^~~~~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:599:37: error: 'WIFI_SCAN_STATION_WAR_DRIVE' was not declared in this scope
+             wifi_scan_obj.StartScan(WIFI_SCAN_STATION_WAR_DRIVE, TFT_GREEN);
+                                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:599:37: note: suggested alternative: 'WIFI_SCAN_TYPE_PASSIVE'
+             wifi_scan_obj.StartScan(WIFI_SCAN_STATION_WAR_DRIVE, TFT_GREEN);
+                                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+                                     WIFI_SCAN_TYPE_PASSIVE
+src/features/cli/CommandLine.cpp:608:37: error: 'WIFI_SCAN_WAR_DRIVE' was not declared in this scope
+             wifi_scan_obj.StartScan(WIFI_SCAN_WAR_DRIVE, TFT_GREEN);
+                                     ^~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:608:37: note: suggested alternative: 'WIFI_SCAN_TYPE_ACTIVE'
+             wifi_scan_obj.StartScan(WIFI_SCAN_WAR_DRIVE, TFT_GREEN);
+                                     ^~~~~~~~~~~~~~~~~~~
+                                     WIFI_SCAN_TYPE_ACTIVE
+src/features/cli/CommandLine.cpp:628:58: error: request for member 'size' in '* probe_req_ssids', which is of non-class type 'int'
+       if ((pr_index < 0) || (pr_index > probe_req_ssids->size() - 1)) {
+                                                          ^~~~
+src/features/cli/CommandLine.cpp:633:11: error: 'evil_portal_obj' was not declared in this scope
+       if (evil_portal_obj.setAP(probe_req_ssids->get(pr_index).essid)) {
+           ^~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:633:50: error: request for member 'get' in '* probe_req_ssids', which is of non-class type 'int'
+       if (evil_portal_obj.setAP(probe_req_ssids->get(pr_index).essid)) {
+                                                  ^~~
+src/features/cli/CommandLine.cpp:635:39: error: request for member 'get' in '* probe_req_ssids', which is of non-class type 'int'
+         Serial.print(probe_req_ssids->get(pr_index).essid);
+                                       ^~~
+src/features/cli/CommandLine.cpp:642:33: error: 'WIFI_SCAN_EVIL_PORTAL' was not declared in this scope
+         wifi_scan_obj.StartScan(WIFI_SCAN_EVIL_PORTAL, TFT_ORANGE);
+                                 ^~~~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:642:33: note: suggested alternative: 'WIFI_SCAN_EAPOL'
+         wifi_scan_obj.StartScan(WIFI_SCAN_EVIL_PORTAL, TFT_ORANGE);
+                                 ^~~~~~~~~~~~~~~~~~~~~
+                                 WIFI_SCAN_EAPOL
+src/features/cli/CommandLine.cpp:667:13: error: 'evil_portal_obj' was not declared in this scope
+             evil_portal_obj.target_html_name = target_html_name;
+             ^~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:675:35: error: 'WIFI_SCAN_EVIL_PORTAL' was not declared in this scope
+           wifi_scan_obj.StartScan(WIFI_SCAN_EVIL_PORTAL, TFT_MAGENTA);
+                                   ^~~~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:675:35: note: suggested alternative: 'WIFI_SCAN_EAPOL'
+           wifi_scan_obj.StartScan(WIFI_SCAN_EVIL_PORTAL, TFT_MAGENTA);
+                                   ^~~~~~~~~~~~~~~~~~~~~
+                                   WIFI_SCAN_EAPOL
+src/features/cli/CommandLine.cpp:685:11: error: 'evil_portal_obj' was not declared in this scope
+           evil_portal_obj.target_html_name = target_html_name;
+           ^~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:691:11: error: 'evil_portal_obj' was not declared in this scope
+           evil_portal_obj.setHtmlFromSerial();
+           ^~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:695:75: error: request for member 'size' in '* access_points', which is of non-class type 'int'
+           if ((target_ap_index >= 0) && (target_ap_index < access_points->size())) {
+                                                                           ^~~~
+src/features/cli/CommandLine.cpp:696:13: error: 'evil_portal_obj' was not declared in this scope
+             evil_portal_obj.setAP(access_points->get(target_ap_index).essid);
+             ^~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:696:50: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+             evil_portal_obj.setAP(access_points->get(target_ap_index).essid);
+                                                  ^~~
+src/features/cli/CommandLine.cpp:697:13: error: 'AccessPoint' was not declared in this scope
+             AccessPoint new_ap = access_points->get(target_ap_index);
+             ^~~~~~~~~~~
+src/features/cli/CommandLine.cpp:697:13: note: suggested alternative: 'access_points'
+             AccessPoint new_ap = access_points->get(target_ap_index);
+             ^~~~~~~~~~~
+             access_points
+src/features/cli/CommandLine.cpp:698:13: error: 'new_ap' was not declared in this scope
+             new_ap.selected = true;
+             ^~~~~~
+src/features/cli/CommandLine.cpp:698:13: note: suggested alternative: 'get_sp'
+             new_ap.selected = true;
+             ^~~~~~
+             get_sp
+src/features/cli/CommandLine.cpp:699:28: error: request for member 'set' in '* access_points', which is of non-class type 'int'
+             access_points->set(target_ap_index, new_ap);
+                            ^~~
+src/features/cli/CommandLine.cpp:709:31: error: 'WIFI_SCAN_AP_STA' was not declared in this scope
+       wifi_scan_obj.StartScan(WIFI_SCAN_AP_STA, TFT_MAGENTA);
+                               ^~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:709:31: note: suggested alternative: 'WIFI_SCAN_AP'
+       wifi_scan_obj.StartScan(WIFI_SCAN_AP_STA, TFT_MAGENTA);
+                               ^~~~~~~~~~~~~~~~
+                               WIFI_SCAN_AP
+src/features/cli/CommandLine.cpp:721:33: error: 'WIFI_SCAN_TARGET_AP' was not declared in this scope
+         wifi_scan_obj.StartScan(WIFI_SCAN_TARGET_AP, TFT_MAGENTA);
+                                 ^~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:721:33: note: suggested alternative: 'WIFI_SCAN_FAILED'
+         wifi_scan_obj.StartScan(WIFI_SCAN_TARGET_AP, TFT_MAGENTA);
+                                 ^~~~~~~~~~~~~~~~~~~
+                                 WIFI_SCAN_FAILED
+src/features/cli/CommandLine.cpp:726:33: error: 'WIFI_SCAN_TARGET_AP_FULL' was not declared in this scope
+         wifi_scan_obj.StartScan(WIFI_SCAN_TARGET_AP_FULL, TFT_MAGENTA);
+                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:726:33: note: suggested alternative: 'WIFI_SCAN_TYPE_ACTIVE'
+         wifi_scan_obj.StartScan(WIFI_SCAN_TARGET_AP_FULL, TFT_MAGENTA);
+                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+                                 WIFI_SCAN_TYPE_ACTIVE
+src/features/cli/CommandLine.cpp:737:31: error: 'WIFI_SCAN_RAW_CAPTURE' was not declared in this scope
+       wifi_scan_obj.StartScan(WIFI_SCAN_RAW_CAPTURE, TFT_WHITE);
+                               ^~~~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:737:31: note: suggested alternative: 'WIFI_SCAN_TYPE_ACTIVE'
+       wifi_scan_obj.StartScan(WIFI_SCAN_RAW_CAPTURE, TFT_WHITE);
+                               ^~~~~~~~~~~~~~~~~~~~~
+                               WIFI_SCAN_TYPE_ACTIVE
+src/features/cli/CommandLine.cpp:741:25: error: request for member 'size' in '* access_points', which is of non-class type 'int'
+       if(access_points->size() < 1)
+                         ^~~~
+src/features/cli/CommandLine.cpp:751:31: error: 'WIFI_SCAN_STATION' was not declared in this scope
+       wifi_scan_obj.StartScan(WIFI_SCAN_STATION, TFT_ORANGE);
+                               ^~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:751:31: note: suggested alternative: 'WIFI_SCAN_EAPOL'
+       wifi_scan_obj.StartScan(WIFI_SCAN_STATION, TFT_ORANGE);
+                               ^~~~~~~~~~~~~~~~~
+                               WIFI_SCAN_EAPOL
+src/features/cli/CommandLine.cpp:771:31: error: 'WIFI_SCAN_SAE_COMMIT' was not declared in this scope
+       wifi_scan_obj.StartScan(WIFI_SCAN_SAE_COMMIT, TFT_MAGENTA);
+                               ^~~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:771:31: note: suggested alternative: 'WIFI_SCAN_DONE_BIT'
+       wifi_scan_obj.StartScan(WIFI_SCAN_SAE_COMMIT, TFT_MAGENTA);
+                               ^~~~~~~~~~~~~~~~~~~~
+                               WIFI_SCAN_DONE_BIT
+src/features/cli/CommandLine.cpp:811:31: error: 'WIFI_SCAN_PINESCAN' was not declared in this scope
+       wifi_scan_obj.StartScan(WIFI_SCAN_PINESCAN, TFT_MAGENTA);
+                               ^~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:811:31: note: suggested alternative: 'WIFI_SCAN_DONE_BIT'
+       wifi_scan_obj.StartScan(WIFI_SCAN_PINESCAN, TFT_MAGENTA);
+                               ^~~~~~~~~~~~~~~~~~
+                               WIFI_SCAN_DONE_BIT
+src/features/cli/CommandLine.cpp:821:31: error: 'WIFI_SCAN_MULTISSID' was not declared in this scope
+       wifi_scan_obj.StartScan(WIFI_SCAN_MULTISSID, TFT_MAGENTA);
+                               ^~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:821:31: note: suggested alternative: 'WIFI_SCAN_ESPRESSIF'
+       wifi_scan_obj.StartScan(WIFI_SCAN_MULTISSID, TFT_MAGENTA);
+                               ^~~~~~~~~~~~~~~~~~~
+                               WIFI_SCAN_ESPRESSIF
+src/features/cli/CommandLine.cpp:859:33: error: 'WIFI_SCAN_ACTIVE_LIST_EAPOL' was not declared in this scope
+         wifi_scan_obj.StartScan(WIFI_SCAN_ACTIVE_LIST_EAPOL, TFT_VIOLET);
+                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:859:33: note: suggested alternative: 'WIFI_SCAN_EAPOL'
+         wifi_scan_obj.StartScan(WIFI_SCAN_ACTIVE_LIST_EAPOL, TFT_VIOLET);
+                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+                                 WIFI_SCAN_EAPOL
+src/features/cli/CommandLine.cpp:863:33: error: 'WIFI_SCAN_ACTIVE_EAPOL' was not declared in this scope
+         wifi_scan_obj.StartScan(WIFI_SCAN_ACTIVE_EAPOL, TFT_VIOLET);
+                                 ^~~~~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:863:33: note: suggested alternative: 'WIFI_SCAN_EAPOL'
+         wifi_scan_obj.StartScan(WIFI_SCAN_ACTIVE_EAPOL, TFT_VIOLET);
+                                 ^~~~~~~~~~~~~~~~~~~~~~
+                                 WIFI_SCAN_EAPOL
+src/features/cli/CommandLine.cpp:874:31: error: 'WIFI_SCAN_DETECT_FOLLOW' was not declared in this scope
+       wifi_scan_obj.StartScan(WIFI_SCAN_DETECT_FOLLOW, TFT_MAGENTA);
+                               ^~~~~~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:874:31: note: suggested alternative: 'WIFI_SCAN_DONE_BIT'
+       wifi_scan_obj.StartScan(WIFI_SCAN_DETECT_FOLLOW, TFT_MAGENTA);
+                               ^~~~~~~~~~~~~~~~~~~~~~~
+                               WIFI_SCAN_DONE_BIT
+src/features/cli/CommandLine.cpp:909:56: error: request for member 'size' in '* access_points', which is of non-class type 'int'
+       if ((ap_index < 0) || (ap_index > access_points->size() - 1)) {
+                                                        ^~~~
+src/features/cli/CommandLine.cpp:920:48: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+         wifi_scan_obj.RunSetMac(access_points->get(filter_ap).bssid, true);
+                                                ^~~
+src/features/cli/CommandLine.cpp:935:53: error: request for member 'size' in '* stations', which is of non-class type 'int'
+       if ((sta_index < 0) || (sta_index > stations->size() - 1)) {
+                                                     ^~~~
+src/features/cli/CommandLine.cpp:946:43: error: request for member 'get' in '* stations', which is of non-class type 'int'
+         wifi_scan_obj.RunSetMac(stations->get(filter_sta).mac, false);
+                                           ^~~
+src/features/cli/CommandLine.cpp:1000:39: error: 'WIFI_ATTACK_DEAUTH' was not declared in this scope
+               wifi_scan_obj.StartScan(WIFI_ATTACK_DEAUTH, TFT_RED);
+                                       ^~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1000:39: note: suggested alternative: 'WIFI_SCAN_DEAUTH'
+               wifi_scan_obj.StartScan(WIFI_ATTACK_DEAUTH, TFT_RED);
+                                       ^~~~~~~~~~~~~~~~~~
+                                       WIFI_SCAN_DEAUTH
+src/features/cli/CommandLine.cpp:1003:39: error: 'WIFI_ATTACK_DEAUTH_TARGETED' was not declared in this scope
+               wifi_scan_obj.StartScan(WIFI_ATTACK_DEAUTH_TARGETED, TFT_ORANGE);
+                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1003:39: note: suggested alternative: 'WIFI_ATTACK_BEACON_LIST'
+               wifi_scan_obj.StartScan(WIFI_ATTACK_DEAUTH_TARGETED, TFT_ORANGE);
+                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+                                       WIFI_ATTACK_BEACON_LIST
+src/features/cli/CommandLine.cpp:1016:37: error: 'WIFI_ATTACK_DEAUTH_MANUAL' was not declared in this scope
+             wifi_scan_obj.StartScan(WIFI_ATTACK_DEAUTH_MANUAL, TFT_RED);
+                                     ^~~~~~~~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1016:37: note: suggested alternative: 'WIFI_ATTACK_BEACON_SPAM'
+             wifi_scan_obj.StartScan(WIFI_ATTACK_DEAUTH_MANUAL, TFT_RED);
+                                     ^~~~~~~~~~~~~~~~~~~~~~~~~
+                                     WIFI_ATTACK_BEACON_SPAM
+src/features/cli/CommandLine.cpp:1028:37: error: 'WIFI_ATTACK_BAD_MSG' was not declared in this scope
+             wifi_scan_obj.StartScan(WIFI_ATTACK_BAD_MSG, TFT_RED);
+                                     ^~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1028:37: note: suggested alternative: 'WIFI_ATTACK_BEACON_LIST'
+             wifi_scan_obj.StartScan(WIFI_ATTACK_BAD_MSG, TFT_RED);
+                                     ^~~~~~~~~~~~~~~~~~~
+                                     WIFI_ATTACK_BEACON_LIST
+src/features/cli/CommandLine.cpp:1037:37: error: 'WIFI_ATTACK_BAD_MSG_TARGETED' was not declared in this scope
+             wifi_scan_obj.StartScan(WIFI_ATTACK_BAD_MSG_TARGETED, TFT_YELLOW);
+                                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1037:37: note: suggested alternative: 'WIFI_ATTACK_BEACON_LIST'
+             wifi_scan_obj.StartScan(WIFI_ATTACK_BAD_MSG_TARGETED, TFT_YELLOW);
+                                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                                     WIFI_ATTACK_BEACON_LIST
+src/features/cli/CommandLine.cpp:1048:37: error: 'WIFI_ATTACK_SLEEP' was not declared in this scope
+             wifi_scan_obj.StartScan(WIFI_ATTACK_SLEEP, TFT_RED);
+                                     ^~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1048:37: note: suggested alternative: 'WIFI_AUTH_WEP'
+             wifi_scan_obj.StartScan(WIFI_ATTACK_SLEEP, TFT_RED);
+                                     ^~~~~~~~~~~~~~~~~
+                                     WIFI_AUTH_WEP
+src/features/cli/CommandLine.cpp:1057:37: error: 'WIFI_ATTACK_SLEEP_TARGETED' was not declared in this scope
+             wifi_scan_obj.StartScan(WIFI_ATTACK_SLEEP_TARGETED, TFT_MAGENTA);
+                                     ^~~~~~~~~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1057:37: note: suggested alternative: 'WIFI_ATTACK_RICK_ROLL'
+             wifi_scan_obj.StartScan(WIFI_ATTACK_SLEEP_TARGETED, TFT_MAGENTA);
+                                     ^~~~~~~~~~~~~~~~~~~~~~~~~~
+                                     WIFI_ATTACK_RICK_ROLL
+src/features/cli/CommandLine.cpp:1095:37: error: 'WIFI_ATTACK_AP_SPAM' was not declared in this scope
+             wifi_scan_obj.StartScan(WIFI_ATTACK_AP_SPAM, TFT_MAGENTA);
+                                     ^~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1095:37: note: suggested alternative: 'WIFI_ATTACK_BEACON_SPAM'
+             wifi_scan_obj.StartScan(WIFI_ATTACK_AP_SPAM, TFT_MAGENTA);
+                                     ^~~~~~~~~~~~~~~~~~~
+                                     WIFI_ATTACK_BEACON_SPAM
+src/features/cli/CommandLine.cpp:1111:35: error: 'WIFI_ATTACK_AUTH' was not declared in this scope
+           wifi_scan_obj.StartScan(WIFI_ATTACK_AUTH, TFT_RED);
+                                   ^~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1111:35: note: suggested alternative: 'WIFI_TX_ANT_AUTO'
+           wifi_scan_obj.StartScan(WIFI_ATTACK_AUTH, TFT_RED);
+                                   ^~~~~~~~~~~~~~~~
+                                   WIFI_TX_ANT_AUTO
+src/features/cli/CommandLine.cpp:1128:35: error: 'WIFI_ATTACK_FUNNY_BEACON' was not declared in this scope
+           wifi_scan_obj.StartScan(WIFI_ATTACK_FUNNY_BEACON, TFT_CYAN);
+                                   ^~~~~~~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1128:35: note: suggested alternative: 'ATTACK_TYPE_BEACON'
+           wifi_scan_obj.StartScan(WIFI_ATTACK_FUNNY_BEACON, TFT_CYAN);
+                                   ^~~~~~~~~~~~~~~~~~~~~~~~
+                                   ATTACK_TYPE_BEACON
+src/features/cli/CommandLine.cpp:1137:35: error: 'WIFI_ATTACK_SAE_COMMIT' was not declared in this scope
+           wifi_scan_obj.StartScan(WIFI_ATTACK_SAE_COMMIT, TFT_CYAN);
+                                   ^~~~~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1137:35: note: suggested alternative: 'WIFI_ATTACK_BEACON_LIST'
+           wifi_scan_obj.StartScan(WIFI_ATTACK_SAE_COMMIT, TFT_CYAN);
+                                   ^~~~~~~~~~~~~~~~~~~~~~
+                                   WIFI_ATTACK_BEACON_LIST
+src/features/cli/CommandLine.cpp:1166:37: error: 'BT_SCAN_AIRTAG' was not declared in this scope
+             wifi_scan_obj.StartScan(BT_SCAN_AIRTAG, TFT_WHITE);
+                                     ^~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1166:37: note: suggested alternative: 'BT_SCAN_ALL'
+             wifi_scan_obj.StartScan(BT_SCAN_AIRTAG, TFT_WHITE);
+                                     ^~~~~~~~~~~~~~
+                                     BT_SCAN_ALL
+src/features/cli/CommandLine.cpp:1175:37: error: 'BT_SCAN_FLIPPER' was not declared in this scope
+             wifi_scan_obj.StartScan(BT_SCAN_FLIPPER, TFT_ORANGE);
+                                     ^~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1175:37: note: suggested alternative: 'BT_SCAN_SKIMMERS'
+             wifi_scan_obj.StartScan(BT_SCAN_FLIPPER, TFT_ORANGE);
+                                     ^~~~~~~~~~~~~~~
+                                     BT_SCAN_SKIMMERS
+src/features/cli/CommandLine.cpp:1184:37: error: 'BT_SCAN_FLOCK' was not declared in this scope
+             wifi_scan_obj.StartScan(BT_SCAN_FLOCK, TFT_ORANGE);
+                                     ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1184:37: note: suggested alternative: 'BT_SCAN_ALL'
+             wifi_scan_obj.StartScan(BT_SCAN_FLOCK, TFT_ORANGE);
+                                     ^~~~~~~~~~~~~
+                                     BT_SCAN_ALL
+src/features/cli/CommandLine.cpp:1206:37: error: request for member 'size' in '* airtags', which is of non-class type 'int'
+           if (target_mac < airtags->size()) {
+                                     ^~~~
+src/features/cli/CommandLine.cpp:1207:42: error: request for member 'size' in '* airtags', which is of non-class type 'int'
+             for (int i = 0; i < airtags->size(); i++) {
+                                          ^~~~
+src/features/cli/CommandLine.cpp:1208:15: error: 'AirTag' was not declared in this scope
+               AirTag at = airtags->get(i);
+               ^~~~~~
+src/features/cli/CommandLine.cpp:1208:15: note: suggested alternative: 'airtags'
+               AirTag at = airtags->get(i);
+               ^~~~~~
+               airtags
+src/features/cli/CommandLine.cpp:1210:17: error: 'at' was not declared in this scope
+                 at.selected = true;
+                 ^~
+src/features/cli/CommandLine.cpp:1212:17: error: 'at' was not declared in this scope
+                 at.selected = false;
+                 ^~
+src/features/cli/CommandLine.cpp:1213:24: error: request for member 'set' in '* airtags', which is of non-class type 'int'
+               airtags->set(i, at);
+                        ^~~
+src/features/cli/CommandLine.cpp:1213:31: error: 'at' was not declared in this scope
+               airtags->set(i, at);
+                               ^~
+src/features/cli/CommandLine.cpp:1216:37: error: request for member 'get' in '* airtags', which is of non-class type 'int'
+             Serial.println(airtags->get(target_mac).mac);
+                                     ^~~
+src/features/cli/CommandLine.cpp:1221:37: error: 'BT_SPOOF_AIRTAG' was not declared in this scope
+             wifi_scan_obj.StartScan(BT_SPOOF_AIRTAG, TFT_WHITE);
+                                     ^~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1221:37: note: suggested alternative: 'BT_SPOOFAT_CMD'
+             wifi_scan_obj.StartScan(BT_SPOOF_AIRTAG, TFT_WHITE);
+                                     ^~~~~~~~~~~~~~~
+                                     BT_SPOOFAT_CMD
+src/features/cli/CommandLine.cpp:1244:37: error: 'BT_ATTACK_SOUR_APPLE' was not declared in this scope
+             wifi_scan_obj.StartScan(BT_ATTACK_SOUR_APPLE, TFT_GREEN);
+                                     ^~~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1257:37: error: 'BT_ATTACK_SWIFTPAIR_SPAM' was not declared in this scope
+             wifi_scan_obj.StartScan(BT_ATTACK_SWIFTPAIR_SPAM, TFT_CYAN);
+                                     ^~~~~~~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1270:37: error: 'BT_ATTACK_SAMSUNG_SPAM' was not declared in this scope
+             wifi_scan_obj.StartScan(BT_ATTACK_SAMSUNG_SPAM, TFT_CYAN);
+                                     ^~~~~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1270:37: note: suggested alternative: 'WIFI_ATTACK_BEACON_SPAM'
+             wifi_scan_obj.StartScan(BT_ATTACK_SAMSUNG_SPAM, TFT_CYAN);
+                                     ^~~~~~~~~~~~~~~~~~~~~~
+                                     WIFI_ATTACK_BEACON_SPAM
+src/features/cli/CommandLine.cpp:1283:37: error: 'BT_ATTACK_GOOGLE_SPAM' was not declared in this scope
+             wifi_scan_obj.StartScan(BT_ATTACK_GOOGLE_SPAM, TFT_CYAN);
+                                     ^~~~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1283:37: note: suggested alternative: 'ATTACK_TYPE_SAE'
+             wifi_scan_obj.StartScan(BT_ATTACK_GOOGLE_SPAM, TFT_CYAN);
+                                     ^~~~~~~~~~~~~~~~~~~~~
+                                     ATTACK_TYPE_SAE
+src/features/cli/CommandLine.cpp:1296:37: error: 'BT_ATTACK_FLIPPER_SPAM' was not declared in this scope
+             wifi_scan_obj.StartScan(BT_ATTACK_FLIPPER_SPAM, TFT_ORANGE);
+                                     ^~~~~~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1296:37: note: suggested alternative: 'ATTACK_TYPE_SAE'
+             wifi_scan_obj.StartScan(BT_ATTACK_FLIPPER_SPAM, TFT_ORANGE);
+                                     ^~~~~~~~~~~~~~~~~~~~~~
+                                     ATTACK_TYPE_SAE
+src/features/cli/CommandLine.cpp:1309:37: error: 'BT_ATTACK_SPAM_ALL' was not declared in this scope
+             wifi_scan_obj.StartScan(BT_ATTACK_SPAM_ALL, TFT_MAGENTA);
+                                     ^~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1309:37: note: suggested alternative: 'BT_SCAN_ALL'
+             wifi_scan_obj.StartScan(BT_ATTACK_SPAM_ALL, TFT_MAGENTA);
+                                     ^~~~~~~~~~~~~~~~~~
+                                     BT_SCAN_ALL
+src/features/cli/CommandLine.cpp:1323:15: error: 'gps_obj' was not declared in this scope
+           if (gps_obj.getGpsModuleStatus()) {
+               ^~~~~~~
+src/features/cli/CommandLine.cpp:1323:15: note: suggested alternative: 'led_obj'
+           if (gps_obj.getGpsModuleStatus()) {
+               ^~~~~~~
+               led_obj
+src/features/cli/CommandLine.cpp:1331:37: error: 'BT_SCAN_WAR_DRIVE' was not declared in this scope
+             wifi_scan_obj.StartScan(BT_SCAN_WAR_DRIVE, TFT_GREEN);
+                                     ^~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1331:37: note: suggested alternative: 'BT_SCAN_ALL'
+             wifi_scan_obj.StartScan(BT_SCAN_WAR_DRIVE, TFT_GREEN);
+                                     ^~~~~~~~~~~~~~~~~
+                                     BT_SCAN_ALL
+src/features/cli/CommandLine.cpp:1389:7: error: 'wifi_scan_obj' was not declared in this scope
+   if (wifi_scan_obj.wifi_connected) {
+       ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1389:7: note: suggested alternative: 'wifi_sta_info_t'
+   if (wifi_scan_obj.wifi_connected) {
+       ^~~~~~~~~~~~~
+       wifi_sta_info_t
+src/features/cli/CommandLine.cpp:1398:31: error: 'WIFI_PING_SCAN' was not declared in this scope
+       wifi_scan_obj.StartScan(WIFI_PING_SCAN, TFT_GREEN);
+                               ^~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1398:31: note: suggested alternative: 'WIFI_FAST_SCAN'
+       wifi_scan_obj.StartScan(WIFI_PING_SCAN, TFT_GREEN);
+                               ^~~~~~~~~~~~~~
+                               WIFI_FAST_SCAN
+src/features/cli/CommandLine.cpp:1409:33: error: 'WIFI_ARP_SCAN' was not declared in this scope
+         wifi_scan_obj.StartScan(WIFI_ARP_SCAN, TFT_CYAN);
+                                 ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1409:33: note: suggested alternative: 'WIFI_FAST_SCAN'
+         wifi_scan_obj.StartScan(WIFI_ARP_SCAN, TFT_CYAN);
+                                 ^~~~~~~~~~~~~
+                                 WIFI_FAST_SCAN
+src/features/cli/CommandLine.cpp:1421:35: error: 'GPS_POI' was not declared in this scope
+           wifi_scan_obj.StartScan(GPS_POI, TFT_CYAN);
+                                   ^~~~~~~
+src/features/cli/CommandLine.cpp:1421:35: note: suggested alternative: 'GPS_CMD'
+           wifi_scan_obj.StartScan(GPS_POI, TFT_CYAN);
+                                   ^~~~~~~
+                                   GPS_CMD
+src/features/cli/CommandLine.cpp:1428:43: error: 'GPS_POI' was not declared in this scope
+           wifi_scan_obj.currentScanMode = GPS_POI;
+                                           ^~~~~~~
+src/features/cli/CommandLine.cpp:1428:43: note: suggested alternative: 'GPS_CMD'
+           wifi_scan_obj.currentScanMode = GPS_POI;
+                                           ^~~~~~~
+                                           GPS_CMD
+src/features/cli/CommandLine.cpp:1451:43: error: 'GPS_POI' was not declared in this scope
+           wifi_scan_obj.currentScanMode = GPS_POI;
+                                           ^~~~~~~
+src/features/cli/CommandLine.cpp:1451:43: note: suggested alternative: 'GPS_CMD'
+           wifi_scan_obj.currentScanMode = GPS_POI;
+                                           ^~~~~~~
+                                           GPS_CMD
+src/features/cli/CommandLine.cpp:1484:37: error: 'WIFI_PORT_SCAN_ALL' was not declared in this scope
+             wifi_scan_obj.StartScan(WIFI_PORT_SCAN_ALL, TFT_BLUE);
+                                     ^~~~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1484:37: note: suggested alternative: 'WIFI_SCAN_ALL'
+             wifi_scan_obj.StartScan(WIFI_PORT_SCAN_ALL, TFT_BLUE);
+                                     ^~~~~~~~~~~~~~~~~~
+                                     WIFI_SCAN_ALL
+src/features/cli/CommandLine.cpp:1497:25: error: 'WIFI_SCAN_SSH' was not declared in this scope
+           target_mode = WIFI_SCAN_SSH;
+                         ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1497:25: note: suggested alternative: 'WIFI_SCAN_ALL'
+           target_mode = WIFI_SCAN_SSH;
+                         ^~~~~~~~~~~~~
+                         WIFI_SCAN_ALL
+src/features/cli/CommandLine.cpp:1499:25: error: 'WIFI_SCAN_TELNET' was not declared in this scope
+           target_mode = WIFI_SCAN_TELNET;
+                         ^~~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1499:25: note: suggested alternative: 'WIFI_SCAN_ALL'
+           target_mode = WIFI_SCAN_TELNET;
+                         ^~~~~~~~~~~~~~~~
+                         WIFI_SCAN_ALL
+src/features/cli/CommandLine.cpp:1501:25: error: 'WIFI_SCAN_DNS' was not declared in this scope
+           target_mode = WIFI_SCAN_DNS;
+                         ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1501:25: note: suggested alternative: 'WIFI_SCAN_ALL'
+           target_mode = WIFI_SCAN_DNS;
+                         ^~~~~~~~~~~~~
+                         WIFI_SCAN_ALL
+src/features/cli/CommandLine.cpp:1503:25: error: 'WIFI_SCAN_HTTP' was not declared in this scope
+           target_mode = WIFI_SCAN_HTTP;
+                         ^~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1503:25: note: suggested alternative: 'WIFI_SCAN_AP'
+           target_mode = WIFI_SCAN_HTTP;
+                         ^~~~~~~~~~~~~~
+                         WIFI_SCAN_AP
+src/features/cli/CommandLine.cpp:1505:25: error: 'WIFI_SCAN_SMTP' was not declared in this scope
+           target_mode = WIFI_SCAN_SMTP;
+                         ^~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1505:25: note: suggested alternative: 'WIFI_SCAN_AP'
+           target_mode = WIFI_SCAN_SMTP;
+                         ^~~~~~~~~~~~~~
+                         WIFI_SCAN_AP
+src/features/cli/CommandLine.cpp:1507:25: error: 'WIFI_SCAN_HTTPS' was not declared in this scope
+           target_mode = WIFI_SCAN_HTTPS;
+                         ^~~~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1507:25: note: suggested alternative: 'WIFI_SCAN_AP'
+           target_mode = WIFI_SCAN_HTTPS;
+                         ^~~~~~~~~~~~~~~
+                         WIFI_SCAN_AP
+src/features/cli/CommandLine.cpp:1509:25: error: 'WIFI_SCAN_RDP' was not declared in this scope
+           target_mode = WIFI_SCAN_RDP;
+                         ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1509:25: note: suggested alternative: 'WIFI_SCAN_AP'
+           target_mode = WIFI_SCAN_RDP;
+                         ^~~~~~~~~~~~~
+                         WIFI_SCAN_AP
+src/features/cli/CommandLine.cpp:1546:42: error: request for member 'size' in '* access_points', which is of non-class type 'int'
+       for (int i = 0; i < access_points->size(); i++) {
+                                          ^~~~
+src/features/cli/CommandLine.cpp:1547:28: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+         if (access_points->get(i).selected) {
+                            ^~~
+src/features/cli/CommandLine.cpp:1548:77: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+           Serial.println("[" + (String)i + "][CH:" + (String)access_points->get(i).channel + "] " + access_points->get(i).essid + " " + (String)access_points->get(i).rssi + " (selected)");
+                                                                             ^~~
+src/features/cli/CommandLine.cpp:1548:116: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+           Serial.println("[" + (String)i + "][CH:" + (String)access_points->get(i).channel + "] " + access_points->get(i).essid + " " + (String)access_points->get(i).rssi + " (selected)");
+                                                                                                                    ^~~
+src/features/cli/CommandLine.cpp:1548:160: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+           Serial.println("[" + (String)i + "][CH:" + (String)access_points->get(i).channel + "] " + access_points->get(i).essid + " " + (String)access_points->get(i).rssi + " (selected)");
+                                                                                                                                                                ^~~
+src/features/cli/CommandLine.cpp:1552:77: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+           Serial.println("[" + (String)i + "][CH:" + (String)access_points->get(i).channel + "] " + access_points->get(i).essid + " " + (String)access_points->get(i).rssi);
+                                                                             ^~~
+src/features/cli/CommandLine.cpp:1552:116: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+           Serial.println("[" + (String)i + "][CH:" + (String)access_points->get(i).channel + "] " + access_points->get(i).essid + " " + (String)access_points->get(i).rssi);
+                                                                                                                    ^~~
+src/features/cli/CommandLine.cpp:1552:160: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+           Serial.println("[" + (String)i + "][CH:" + (String)access_points->get(i).channel + "] " + access_points->get(i).essid + " " + (String)access_points->get(i).rssi);
+                                                                                                                                                                ^~~
+src/features/cli/CommandLine.cpp:1564:44: error: request for member 'size' in '* probe_req_ssids', which is of non-class type 'int'
+       for (int i = 0; i < probe_req_ssids->size(); i++) {
+                                            ^~~~
+src/features/cli/CommandLine.cpp:1565:66: error: request for member 'get' in '* probe_req_ssids', which is of non-class type 'int'
+         Serial.println("[" + (String)i + "] " + probe_req_ssids->get(i).essid);
+                                                                  ^~~
+src/features/cli/CommandLine.cpp:1570:34: error: request for member 'size' in '* ssids', which is of non-class type 'int'
+       for (int i = 0; i < ssids->size(); i++) {
+                                  ^~~~
+src/features/cli/CommandLine.cpp:1571:20: error: request for member 'get' in '* ssids', which is of non-class type 'int'
+         if (ssids->get(i).selected) {
+                    ^~~
+src/features/cli/CommandLine.cpp:1572:58: error: request for member 'get' in '* ssids', which is of non-class type 'int'
+           Serial.println("[" + (String)i + "] " + ssids->get(i).essid + " (selected)");
+                                                          ^~~
+src/features/cli/CommandLine.cpp:1576:58: error: request for member 'get' in '* ssids', which is of non-class type 'int'
+           Serial.println("[" + (String)i + "] " + ssids->get(i).essid);
+                                                          ^~~
+src/features/cli/CommandLine.cpp:1583:42: error: request for member 'size' in '* access_points', which is of non-class type 'int'
+       for (int x = 0; x < access_points->size(); x++) {
+                                          ^~~~
+src/features/cli/CommandLine.cpp:1584:64: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+         Serial.println("[" + (String)x + "] " + access_points->get(x).essid + " " + (String)access_points->get(x).rssi + ":");
+                                                                ^~~
+src/features/cli/CommandLine.cpp:1584:108: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+         Serial.println("[" + (String)x + "] " + access_points->get(x).essid + " " + (String)access_points->get(x).rssi + ":");
+                                                                                                            ^~~
+src/features/cli/CommandLine.cpp:1585:44: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+         for (int i = 0; i < access_points->get(x).stations->size(); i++) {
+                                            ^~~
+src/features/cli/CommandLine.cpp:1586:11: error: 'wifi_scan_obj' was not declared in this scope
+           wifi_scan_obj.getMAC(sta_mac, stations->get(access_points->get(x).stations->get(i)).mac, 0);
+           ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1586:11: note: suggested alternative: 'wifi_sta_info_t'
+           wifi_scan_obj.getMAC(sta_mac, stations->get(access_points->get(x).stations->get(i)).mac, 0);
+           ^~~~~~~~~~~~~
+           wifi_sta_info_t
+src/features/cli/CommandLine.cpp:1586:51: error: request for member 'get' in '* stations', which is of non-class type 'int'
+           wifi_scan_obj.getMAC(sta_mac, stations->get(access_points->get(x).stations->get(i)).mac, 0);
+                                                   ^~~
+src/features/cli/CommandLine.cpp:1586:70: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+           wifi_scan_obj.getMAC(sta_mac, stations->get(access_points->get(x).stations->get(i)).mac, 0);
+                                                                      ^~~
+src/features/cli/CommandLine.cpp:1587:25: error: request for member 'get' in '* stations', which is of non-class type 'int'
+           if (stations->get(access_points->get(x).stations->get(i)).selected) {
+                         ^~~
+src/features/cli/CommandLine.cpp:1587:44: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+           if (stations->get(access_points->get(x).stations->get(i)).selected) {
+                                            ^~~
+src/features/cli/CommandLine.cpp:1588:57: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+             Serial.print("  [" + (String)access_points->get(x).stations->get(i) + "] ");
+                                                         ^~~
+src/features/cli/CommandLine.cpp:1594:57: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+             Serial.print("  [" + (String)access_points->get(x).stations->get(i) + "] ");
+                                                         ^~~
+src/features/cli/CommandLine.cpp:1603:36: error: request for member 'size' in '* airtags', which is of non-class type 'int'
+       for (int i = 0; i < airtags->size(); i++) {
+                                    ^~~~
+src/features/cli/CommandLine.cpp:1604:62: error: request for member 'get' in '* airtags', which is of non-class type 'int'
+         Serial.println("[" + (String)i + "]MAC: " + airtags->get(i).mac);
+                                                              ^~~
+src/features/cli/CommandLine.cpp:1617:7: error: 'wifi_scan_obj' was not declared in this scope
+       wifi_scan_obj.RunAPInfo(filter_ap, false);
+       ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1617:7: note: suggested alternative: 'wifi_sta_info_t'
+       wifi_scan_obj.RunAPInfo(filter_ap, false);
+       ^~~~~~~~~~~~~
+       wifi_sta_info_t
+src/features/cli/CommandLine.cpp:1620:7: error: 'wifi_scan_obj' was not declared in this scope
+       wifi_scan_obj.currentScanMode = SHOW_INFO;
+       ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1620:7: note: suggested alternative: 'wifi_sta_info_t'
+       wifi_scan_obj.currentScanMode = SHOW_INFO;
+       ^~~~~~~~~~~~~
+       wifi_sta_info_t
+src/features/cli/CommandLine.cpp:1635:62: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+       Serial.println("Using SSID: " + (String)access_points->get(index).essid + " Password: " + (String)password);
+                                                              ^~~
+src/features/cli/CommandLine.cpp:1638:7: error: 'wifi_scan_obj' was not declared in this scope
+       wifi_scan_obj.joinWiFi(access_points->get(index).essid, password, false);
+       ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1638:7: note: suggested alternative: 'wifi_sta_info_t'
+       wifi_scan_obj.joinWiFi(access_points->get(index).essid, password, false);
+       ^~~~~~~~~~~~~
+       wifi_sta_info_t
+src/features/cli/CommandLine.cpp:1638:45: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+       wifi_scan_obj.joinWiFi(access_points->get(index).essid, password, false);
+                                             ^~~
+src/features/cli/CommandLine.cpp:1650:9: error: 'wifi_scan_obj' was not declared in this scope
+         wifi_scan_obj.joinWiFi(ssid, pw, false);
+         ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1650:9: note: suggested alternative: 'wifi_sta_info_t'
+         wifi_scan_obj.joinWiFi(ssid, pw, false);
+         ^~~~~~~~~~~~~
+         wifi_sta_info_t
+src/features/cli/CommandLine.cpp:1683:86: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+         LinkedList<String> ap_index = this->parseCommand(cmd_args.get(ap_sw + 1), ",");
+                                                                                      ^
+src/features/cli/CommandLine.cpp:1687:46: error: request for member 'size' in '* access_points', which is of non-class type 'int'
+           for (int i = 0; i < access_points->size(); i++) {
+                                              ^~~~
+src/features/cli/CommandLine.cpp:1688:32: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+             if (access_points->get(i).selected) {
+                                ^~~
+src/features/cli/CommandLine.cpp:1690:15: error: 'AccessPoint' was not declared in this scope
+               AccessPoint new_ap = access_points->get(i);
+               ^~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1690:15: note: suggested alternative: 'access_points'
+               AccessPoint new_ap = access_points->get(i);
+               ^~~~~~~~~~~
+               access_points
+src/features/cli/CommandLine.cpp:1691:15: error: 'new_ap' was not declared in this scope
+               new_ap.selected = false;
+               ^~~~~~
+src/features/cli/CommandLine.cpp:1691:15: note: suggested alternative: 'get_sp'
+               new_ap.selected = false;
+               ^~~~~~
+               get_sp
+src/features/cli/CommandLine.cpp:1692:30: error: request for member 'set' in '* access_points', which is of non-class type 'int'
+               access_points->set(i, new_ap);
+                              ^~~
+src/features/cli/CommandLine.cpp:1697:15: error: 'AccessPoint' was not declared in this scope
+               AccessPoint new_ap = access_points->get(i);
+               ^~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1697:15: note: suggested alternative: 'access_points'
+               AccessPoint new_ap = access_points->get(i);
+               ^~~~~~~~~~~
+               access_points
+src/features/cli/CommandLine.cpp:1698:15: error: 'new_ap' was not declared in this scope
+               new_ap.selected = true;
+               ^~~~~~
+src/features/cli/CommandLine.cpp:1698:15: note: suggested alternative: 'get_sp'
+               new_ap.selected = true;
+               ^~~~~~
+               get_sp
+src/features/cli/CommandLine.cpp:1699:30: error: request for member 'set' in '* access_points', which is of non-class type 'int'
+               access_points->set(i, new_ap);
+                              ^~~
+src/features/cli/CommandLine.cpp:1710:47: error: request for member 'size' in '* access_points', which is of non-class type 'int'
+             if (!this->inRange(access_points->size(), index)) {
+                                               ^~~~
+src/features/cli/CommandLine.cpp:1715:32: error: request for member 'get' in '* access_points', which is of non-class type 'int'
+             if (access_points->get(index).selected) {
+                                ^~~
+src/features/cli/CommandLine.cpp:1717:15: error: 'AccessPoint' was not declared in this scope
+               AccessPoint new_ap = access_points->get(index);
+               ^~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1717:15: note: suggested alternative: 'access_points'
+               AccessPoint new_ap = access_points->get(index);
+               ^~~~~~~~~~~
+               access_points
+src/features/cli/CommandLine.cpp:1718:15: error: 'new_ap' was not declared in this scope
+               new_ap.selected = false;
+               ^~~~~~
+src/features/cli/CommandLine.cpp:1718:15: note: suggested alternative: 'get_sp'
+               new_ap.selected = false;
+               ^~~~~~
+               get_sp
+src/features/cli/CommandLine.cpp:1719:30: error: request for member 'set' in '* access_points', which is of non-class type 'int'
+               access_points->set(index, new_ap);
+                              ^~~
+src/features/cli/CommandLine.cpp:1724:15: error: 'AccessPoint' was not declared in this scope
+               AccessPoint new_ap = access_points->get(index);
+               ^~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1724:15: note: suggested alternative: 'access_points'
+               AccessPoint new_ap = access_points->get(index);
+               ^~~~~~~~~~~
+               access_points
+src/features/cli/CommandLine.cpp:1725:15: error: 'new_ap' was not declared in this scope
+               new_ap.selected = true;
+               ^~~~~~
+src/features/cli/CommandLine.cpp:1725:15: note: suggested alternative: 'get_sp'
+               new_ap.selected = true;
+               ^~~~~~
+               get_sp
+src/features/cli/CommandLine.cpp:1726:30: error: request for member 'set' in '* access_points', which is of non-class type 'int'
+               access_points->set(index, new_ap);
+                              ^~~
+src/features/cli/CommandLine.cpp:1735:85: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+       LinkedList<String> sta_index = this->parseCommand(cmd_args.get(cl_sw + 1), ",");
+                                                                                     ^
+src/features/cli/CommandLine.cpp:1739:39: error: request for member 'size' in '* stations', which is of non-class type 'int'
+         for (int i = 0; i < stations->size(); i++) {
+                                       ^~~~
+src/features/cli/CommandLine.cpp:1740:25: error: request for member 'get' in '* stations', which is of non-class type 'int'
+           if (stations->get(i).selected) {
+                         ^~~
+src/features/cli/CommandLine.cpp:1742:13: error: 'Station' was not declared in this scope
+             Station new_sta = stations->get(i);
+             ^~~~~~~
+src/features/cli/CommandLine.cpp:1742:13: note: suggested alternative: 'stations'
+             Station new_sta = stations->get(i);
+             ^~~~~~~
+             stations
+src/features/cli/CommandLine.cpp:1743:13: error: 'new_sta' was not declared in this scope
+             new_sta.selected = false;
+             ^~~~~~~
+src/features/cli/CommandLine.cpp:1744:23: error: request for member 'set' in '* stations', which is of non-class type 'int'
+             stations->set(i, new_sta);
+                       ^~~
+src/features/cli/CommandLine.cpp:1749:13: error: 'Station' was not declared in this scope
+             Station new_sta = stations->get(i);
+             ^~~~~~~
+src/features/cli/CommandLine.cpp:1749:13: note: suggested alternative: 'stations'
+             Station new_sta = stations->get(i);
+             ^~~~~~~
+             stations
+src/features/cli/CommandLine.cpp:1750:13: error: 'new_sta' was not declared in this scope
+             new_sta.selected = true;
+             ^~~~~~~
+src/features/cli/CommandLine.cpp:1751:23: error: request for member 'set' in '* stations', which is of non-class type 'int'
+             stations->set(i, new_sta);
+                       ^~~
+src/features/cli/CommandLine.cpp:1762:40: error: request for member 'size' in '* stations', which is of non-class type 'int'
+           if (!this->inRange(stations->size(), index)) {
+                                        ^~~~
+src/features/cli/CommandLine.cpp:1767:25: error: request for member 'get' in '* stations', which is of non-class type 'int'
+           if (stations->get(index).selected) {
+                         ^~~
+src/features/cli/CommandLine.cpp:1769:13: error: 'Station' was not declared in this scope
+             Station new_sta = stations->get(index);
+             ^~~~~~~
+src/features/cli/CommandLine.cpp:1769:13: note: suggested alternative: 'stations'
+             Station new_sta = stations->get(index);
+             ^~~~~~~
+             stations
+src/features/cli/CommandLine.cpp:1770:13: error: 'new_sta' was not declared in this scope
+             new_sta.selected = false;
+             ^~~~~~~
+src/features/cli/CommandLine.cpp:1771:23: error: request for member 'set' in '* stations', which is of non-class type 'int'
+             stations->set(index, new_sta);
+                       ^~~
+src/features/cli/CommandLine.cpp:1776:13: error: 'Station' was not declared in this scope
+             Station new_sta = stations->get(index);
+             ^~~~~~~
+src/features/cli/CommandLine.cpp:1776:13: note: suggested alternative: 'stations'
+             Station new_sta = stations->get(index);
+             ^~~~~~~
+             stations
+src/features/cli/CommandLine.cpp:1777:13: error: 'new_sta' was not declared in this scope
+             new_sta.selected = true;
+             ^~~~~~~
+src/features/cli/CommandLine.cpp:1778:23: error: request for member 'set' in '* stations', which is of non-class type 'int'
+             stations->set(index, new_sta);
+                       ^~~
+src/features/cli/CommandLine.cpp:1788:84: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+       LinkedList<String> ss_index = this->parseCommand(cmd_args.get(ss_sw + 1), ",");
+                                                                                    ^
+src/features/cli/CommandLine.cpp:1792:36: error: request for member 'size' in '* ssids', which is of non-class type 'int'
+         for (int i = 0; i < ssids->size(); i++) {
+                                    ^~~~
+src/features/cli/CommandLine.cpp:1793:22: error: request for member 'get' in '* ssids', which is of non-class type 'int'
+           if (ssids->get(i).selected) {
+                      ^~~
+src/features/cli/CommandLine.cpp:1794:13: error: 'ssid' was not declared in this scope
+             ssid new_ssid = ssids->get(i);
+             ^~~~
+src/features/cli/CommandLine.cpp:1794:13: note: suggested alternative: 'ssids'
+             ssid new_ssid = ssids->get(i);
+             ^~~~
+             ssids
+src/features/cli/CommandLine.cpp:1795:13: error: 'new_ssid' was not declared in this scope
+             new_ssid.selected = false;
+             ^~~~~~~~
+src/features/cli/CommandLine.cpp:1795:13: note: suggested alternative: 'setsid'
+             new_ssid.selected = false;
+             ^~~~~~~~
+             setsid
+src/features/cli/CommandLine.cpp:1796:20: error: request for member 'set' in '* ssids', which is of non-class type 'int'
+             ssids->set(i, new_ssid);
+                    ^~~
+src/features/cli/CommandLine.cpp:1800:13: error: 'ssid' was not declared in this scope
+             ssid new_ssid = ssids->get(i);
+             ^~~~
+src/features/cli/CommandLine.cpp:1800:13: note: suggested alternative: 'ssids'
+             ssid new_ssid = ssids->get(i);
+             ^~~~
+             ssids
+src/features/cli/CommandLine.cpp:1801:13: error: 'new_ssid' was not declared in this scope
+             new_ssid.selected = true;
+             ^~~~~~~~
+src/features/cli/CommandLine.cpp:1801:13: note: suggested alternative: 'setsid'
+             new_ssid.selected = true;
+             ^~~~~~~~
+             setsid
+src/features/cli/CommandLine.cpp:1802:20: error: request for member 'set' in '* ssids', which is of non-class type 'int'
+             ssids->set(i, new_ssid);
+                    ^~~
+src/features/cli/CommandLine.cpp:1811:37: error: request for member 'size' in '* ssids', which is of non-class type 'int'
+           if (!this->inRange(ssids->size(), index)) {
+                                     ^~~~
+src/features/cli/CommandLine.cpp:1816:22: error: request for member 'get' in '* ssids', which is of non-class type 'int'
+           if (ssids->get(index).selected) {
+                      ^~~
+src/features/cli/CommandLine.cpp:1817:13: error: 'ssid' was not declared in this scope
+             ssid new_ssid = ssids->get(index);
+             ^~~~
+src/features/cli/CommandLine.cpp:1817:13: note: suggested alternative: 'ssids'
+             ssid new_ssid = ssids->get(index);
+             ^~~~
+             ssids
+src/features/cli/CommandLine.cpp:1818:13: error: 'new_ssid' was not declared in this scope
+             new_ssid.selected = false;
+             ^~~~~~~~
+src/features/cli/CommandLine.cpp:1818:13: note: suggested alternative: 'setsid'
+             new_ssid.selected = false;
+             ^~~~~~~~
+             setsid
+src/features/cli/CommandLine.cpp:1819:20: error: request for member 'set' in '* ssids', which is of non-class type 'int'
+             ssids->set(index, new_ssid);
+                    ^~~
+src/features/cli/CommandLine.cpp:1823:13: error: 'ssid' was not declared in this scope
+             ssid new_ssid = ssids->get(index);
+             ^~~~
+src/features/cli/CommandLine.cpp:1823:13: note: suggested alternative: 'ssids'
+             ssid new_ssid = ssids->get(index);
+             ^~~~
+             ssids
+src/features/cli/CommandLine.cpp:1824:13: error: 'new_ssid' was not declared in this scope
+             new_ssid.selected = true;
+             ^~~~~~~~
+src/features/cli/CommandLine.cpp:1824:13: note: suggested alternative: 'setsid'
+             new_ssid.selected = true;
+             ^~~~~~~~
+             setsid
+src/features/cli/CommandLine.cpp:1825:20: error: request for member 'set' in '* ssids', which is of non-class type 'int'
+             ssids->set(index, new_ssid);
+                    ^~~
+src/features/cli/CommandLine.cpp:1845:7: error: 'wifi_scan_obj' was not declared in this scope
+       wifi_scan_obj.RunSaveAPList(true);
+       ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1845:7: note: suggested alternative: 'wifi_sta_info_t'
+       wifi_scan_obj.RunSaveAPList(true);
+       ^~~~~~~~~~~~~
+       wifi_sta_info_t
+src/features/cli/CommandLine.cpp:1851:7: error: 'wifi_scan_obj' was not declared in this scope
+       wifi_scan_obj.RunSaveSSIDList(true);
+       ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1851:7: note: suggested alternative: 'wifi_sta_info_t'
+       wifi_scan_obj.RunSaveSSIDList(true);
+       ^~~~~~~~~~~~~
+       wifi_sta_info_t
+src/features/cli/CommandLine.cpp:1862:7: error: 'wifi_scan_obj' was not declared in this scope
+       wifi_scan_obj.RunLoadAPList();
+       ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1862:7: note: suggested alternative: 'wifi_sta_info_t'
+       wifi_scan_obj.RunLoadAPList();
+       ^~~~~~~~~~~~~
+       wifi_sta_info_t
+src/features/cli/CommandLine.cpp:1868:7: error: 'wifi_scan_obj' was not declared in this scope
+       wifi_scan_obj.RunLoadSSIDList();
+       ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1868:7: note: suggested alternative: 'wifi_sta_info_t'
+       wifi_scan_obj.RunLoadSSIDList();
+       ^~~~~~~~~~~~~
+       wifi_sta_info_t
+src/features/cli/CommandLine.cpp:1884:9: error: 'wifi_scan_obj' was not declared in this scope
+         wifi_scan_obj.generateSSIDs(gen_count);
+         ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1884:9: note: suggested alternative: 'wifi_sta_info_t'
+         wifi_scan_obj.generateSSIDs(gen_count);
+         ^~~~~~~~~~~~~
+         wifi_sta_info_t
+src/features/cli/CommandLine.cpp:1889:9: error: 'wifi_scan_obj' was not declared in this scope
+         wifi_scan_obj.addSSID(essid);
+         ^~~~~~~~~~~~~
+src/features/cli/CommandLine.cpp:1889:9: note: suggested alternative: 'wifi_sta_info_t'
+         wifi_scan_obj.addSSID(essid);
+         ^~~~~~~~~~~~~
+         wifi_sta_info_t
+src/features/cli/CommandLine.cpp:1898:33: error: request for member 'size' in '* ssids', which is of non-class type 'int'
+       if (!this->inRange(ssids->size(), index)) {
+                                 ^~~~
+src/features/cli/CommandLine.cpp:1903:14: error: request for member 'remove' in '* ssids', which is of non-class type 'int'
+       ssids->remove(index);
+              ^~~~~~
+*** [.pio/build/esp32_marauder_cyd_2usb/src/features/cli/CommandLine.cpp.o] Error 1
+========================== [FAILED] Took 8.72 seconds ==========================

@@ -17,10 +17,23 @@
 
 #define BATTERY_ANALOG_ON 0
 
-#include "WiFiScan.h"
+#include "../wifi/WiFiScan.h"
 #include "BatteryInterface.h"
 #include "SDInterface.h"
 #include "settings.h"
+
+#ifndef BT_SCAN_ANALYZER
+  #define BT_SCAN_ANALYZER 47
+#endif
+#ifndef WIFI_SCAN_CHAN_ANALYZER
+  #define WIFI_SCAN_CHAN_ANALYZER 46
+#endif
+#ifndef WIFI_SCAN_PACKET_RATE
+  #define WIFI_SCAN_PACKET_RATE 48
+#endif
+#ifndef WIFI_SCAN_CHAN_ACT
+  #define WIFI_SCAN_CHAN_ACT 71
+#endif
 
 #ifdef HAS_BUTTONS
   #include "Switches.h"
@@ -207,11 +220,7 @@ class MenuFunctions
     float calculateGraphScale(int16_t value);
     float calculateGraphScale(uint8_t value);
     float graphScaleCheck(const int16_t array[TFT_WIDTH]);
-    #ifndef HAS_DUAL_BAND
-      float graphScaleCheckSmall(const uint8_t array[MAX_CHANNEL]);
-    #else
-      float graphScaleCheckSmall(const uint8_t array[DUAL_BAND_CHANNELS]);
-    #endif
+    float graphScaleCheckSmall(const uint8_t *array);
     void drawGraph(int16_t *values);
     void drawGraphSmall(uint8_t *values);
     void renderGraphUI(uint8_t scan_mode = 0);
